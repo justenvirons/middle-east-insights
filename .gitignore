@@ -57,5 +57,4 @@ src/*.dll
 # Quarto
 .quarto/
 *_files/
-two-state-solution/*.html
-two-state-solution/*.pdf
+_book/

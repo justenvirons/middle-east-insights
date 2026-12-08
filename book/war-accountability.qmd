@@ -1,0 +1,43 @@
+# Violence, Rhetoric and Accountability {#sec-war-accountability}
+
+Key facts are heavily disputed; both sides contest the other's figures and intent.
+
+## Leaders' Rhetoric Cited as Genocidal
+
+- **Itamar Ben-Gvir (August 2026):** "I think targeted assassinations should be carried out in Gaza, taking down 30 to 40 every night. Not just those who pose an immediate threat... There are people there who are not worthy of life. They shouldn't live. They're not even people" [@toi2026bengvir]. No walk-back found; condemned by the UN and the American Jewish Committee. Supporters say he meant Hamas operatives.
+- **Benjamin Netanyahu:** repeatedly invoked "remember what Amalek did to you"; his defenders say he meant Hamas.
+- **Yoav Gallant (October 2023):** called opponents "human animals" while announcing a total siege; later said he meant Hamas.
+- **Bezalel Smotrich:** "Rafah, Deir al-Balah, Nuseirat – total annihilation," quoting the biblical command to blot out Amalek.
+- These statements feature in South Africa's genocide case at the International Court of Justice [@icj2023southafrica; @wiki2026intent]. Israel rejects the genocide charge.
+
+## War Crimes Proceedings
+
+- **ICC, November 2024:** arrest warrants for Netanyahu and Gallant (including starvation as a method of warfare and crimes against humanity). Accusations, not convictions; Israel rejects ICC jurisdiction [@icc2024warrants].
+- **ICC, Hamas:** warrants sought for Sinwar, Haniyeh and Deif (murder, hostage-taking, rape, torture). Only Deif's was issued; all three are dead.
+
+## Counting the Dead
+
+- Gaza's Hamas-run Health Ministry counts total deaths (over 74,000 by November 2026) without separating civilians from fighters; the UN considers it broadly reliable, Israel disputes it.
+- Israel publishes no civilian count; officials cite a roughly 1:1 civilian-to-combatant ratio.
+- A 2025 leak of an Israeli intelligence database suggested about 83% of those killed to that point were civilians; Israel disputed this.
+- Targeting: Israel names senior commanders killed but not most others. Reports describe AI systems such as "Lavender" flagging suspects; Israel says humans verify every strike. Detailed rules are not public, and independent journalists are largely barred from Gaza.
+
+## Journalists
+
+- CPJ: at least 247 journalists and media workers killed regionwide since October 2023, the deadliest conflict for the press in a century; evidence that at least 32 were deliberately targeted [@cpj2026casualties].
+- Anas al-Sharif (Al Jazeera) was killed in August 2025; Israel cited documents alleging he led a Hamas rocket cell. Press freedom groups and UN experts called the evidence old and unverified; Al Jazeera denied it.
+- An audit found three CPJ-listed cases with reported militant ties.
+
+## West Bank
+
+- The UN counts more than 1,000 Palestinians killed since October 2023, mostly by soldiers, some by settlers (approximate).
+- Israeli groups B'Tselem and Yesh Din document abuses; settler attacks have risen. Israel says raids target armed groups; few soldiers or settlers are charged.
+
+## The Ceasefire (October 2025 to Present)
+
+- At least 1,600 Palestinians and 5 Israeli soldiers killed since the ceasefire, per respective tallies.
+- Gaza's media office claims 6,405 Israeli violations in 410 days; Israel says Hamas violates the deal, chiefly by refusing to disarm and attacking troops. No published count of Hamas attacks was found.
+- Israel's steps: agreed to the ceasefire; scaled back airstrikes in August 2026; on November 29, 2026 approved a pilot entry of the International Stabilization Force to disarm Hamas [@elmoctar2026isf]. But strikes continue and a ground offensive began in central Gaza on November 18.
+- Hamas's steps: says it is committed to a disarmament deal reached with mediators (not yet accepted by Israel) and offered in July to hand over civil administration; it has not yet disarmed and still controls the population.
+
+Sources: [@cpj2026casualties; @toi2026bengvir; @elmoctar2026isf; @reuters2026strikes; @wiki2026intent].

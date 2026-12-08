@@ -1,0 +1,40 @@
+<!-- On phones Quarto hides the page TOC. Copy it into a collapsible
+     "On this page" box at the top of each chapter, shown only on small screens. -->
+<style>
+  #mobile-toc { display: none; }
+  @media (max-width: 991.98px) {
+    #mobile-toc {
+      display: block;
+      margin: 0 0 1.5rem;
+      padding: .5rem .9rem;
+      border: 1px solid var(--bs-border-color, #dee2e6);
+      border-radius: .4rem;
+      background: var(--bs-light, #f8f9fa);
+    }
+    #mobile-toc summary { font-weight: 600; cursor: pointer; }
+    #mobile-toc ul { padding-left: 1.1rem; margin: .4rem 0 .2rem; }
+    #mobile-toc li { margin: .2rem 0; }
+    #mobile-toc a { text-decoration: none; }
+  }
+</style>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var toc = document.querySelector("nav#TOC > ul");
+  var main = document.querySelector("main.content");
+  if (!toc || !main || !toc.querySelector("a")) return;
+  var box = document.createElement("details");
+  box.id = "mobile-toc";
+  var summary = document.createElement("summary");
+  summary.textContent = "On this page";
+  box.appendChild(summary);
+  var list = toc.cloneNode(true);
+  list.removeAttribute("id");
+  list.querySelectorAll("[id]").forEach(function (el) { el.removeAttribute("id"); });
+  list.querySelectorAll("a").forEach(function (a) {
+    a.addEventListener("click", function () { box.open = false; });
+  });
+  box.appendChild(list);
+  var header = main.querySelector("header#title-block-header");
+  if (header) header.after(box); else main.prepend(box);
+});
+</script>
