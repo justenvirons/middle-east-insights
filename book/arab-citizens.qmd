@@ -1,0 +1,130 @@
+# Arab Citizens of Israel {#sec-arab-citizens}
+
+About one in five Israelis is Arab; most share Palestinian roots and have full voting rights, but face real limits on equality.
+
+## Population (approximate)
+
+| Area | Palestinian / Arab population | Notes |
+|---|---|---|
+| Gaza | ~2.1 million | Nearly all Muslim |
+| West Bank (excl. East Jerusalem) | ~3.3 million | ~98% Muslim |
+| East Jerusalem | ~400,000 | Mostly residents, not citizens |
+| Israel (Arab citizens and residents) | 2.157 million (21.1%, April 2026) [@cbs2026druze] | Muslim, Christian, Druze |
+
+- Growth: from 160,000 (13.6%) in 1949 to about 2.07 million (20.9%) by end of 2023, mostly through births.
+- Identity: when asked for one main identity, only about 10–15% pick "Palestinian"; Arab identity, Israeli citizenship and religion rank higher. Many hold layered identities.
+- Opinion: about 46% of Arab citizens back two states on the 1967 lines.
+
+## Communities Within the Arab Population
+
+Israel's roughly 2.1 million Arabs (about 21.5% of the population in 2025) are not one community. Religion, region, way of life and relationship to the state all vary.
+
+| Community | Approx. size | Key features |
+|---|---|---|
+| Sunni Muslims (non-Bedouin) | About 1.5 million | The large majority; concentrated in the Galilee, the "Triangle" and mixed cities; exempt from the draft |
+| Bedouin (Muslim) | About 300,000 in the Negev, plus a smaller group in the Galilee | Formerly nomadic herding tribes; many moved into government-planned towns such as Rahat from the 1960s, while about a third of Negev Bedouin live in unrecognised villages; among the poorest communities; exempt from the draft but some volunteer, especially as trackers |
+| Arab Christians | About 145,000 (6.8% of Arabs) | Mainly Greek Catholic (Melkite), Greek Orthodox, Latin Catholic and Maronite; mostly in the north, with the largest communities in Nazareth and Haifa; highest education levels of any group in Israel; small but growing military enlistment |
+| Druze | About 154,000 | Follow their own faith, which branched off from Islam in the 11th century; mostly in Carmel and Galilee villages; men have been drafted since 1956, and many reject the "Arab" label |
+| Circassians | About 5,000 | Non-Arab Sunni Muslims from the Caucasus, in two Galilee villages (Kfar Kama and Rehaniya); men are drafted; usually counted separately from Arabs |
+
+- **By region:** Roughly half of Arab citizens live in the **Galilee** (Nazareth, Sakhnin, Shefa-Amr); others live in the **Triangle** along the Green Line (Umm al-Fahm, Taibe, Tira, Kafr Qasim), the **Negev**, and the **mixed cities** of Haifa, Jaffa, Acre, Lod and Ramle.
+- **Aramean identity:** Since 2014 some Christians, mainly Maronites, can register their nationality as "Aramean" rather than Arab. Supporters see it as recognising a distinct heritage; critics see it as an attempt to divide Arab citizens.
+- **Druze and the state:** Druze soldiers serve widely, including as senior officers, and many Druze vote for Zionist parties. Many felt betrayed by the 2018 Nation-State Law and held one of the largest protests against it, arguing it ignored their "blood covenant" with the state. Their towns also share many of the land and planning problems of Arab towns.
+- **Education gaps between groups:** In recent government figures, about 71% of Christian high school students achieved university-entry matriculation, similar to Jewish students, compared with about 64% of Druze and 45% of Muslim students [@jns2019christians].
+- **Not citizens, but often counted:** About 400,000 Palestinians in East Jerusalem are mostly permanent residents, and most of the roughly 25,000 Druze in the Golan Heights hold residency rather than citizenship. Government totals for the "Arab population" include East Jerusalem residents, so figures for Arab citizens alone are lower.
+- **Identity labels:** People variously call themselves Arab Israelis, Palestinian citizens of Israel, Arabs of 1948, or simply Israeli, Druze, Bedouin or Christian. Younger and more politically active people more often use "Palestinian."
+
+Sources: [@cbs2026druze; @jns2025christians; @jns2019christians; @mccarthy2025bedouin; @jvl2026population].
+
+## History and Integration
+
+- 1948–1966: citizens, but under military rule and land confiscation.
+- Gradual entry into universities, professions, courts and parliament; large share of Israel's medical workforce.
+- Flashpoints: Land Day (1976), October 2000 protests (13 Arab citizens killed by police), 2018 Nation-State Law [@knesset2018nationstate].
+- Muslims are exempt from military service; most favor optional civilian service.
+- Ongoing gaps: poverty, housing shortages, a severe crime wave.
+- Case for a model of integration: record voting and representation, professional success, a party in government. Counterpoint: many reject "assimilation" and seek equality while keeping a distinct identity.
+
+## Arab-Led Parties
+
+- **Ra'am (8 seats in 2026):** socially conservative Islamist party from the Islamic Movement's southern branch; focuses on crime, budgets, housing and Bedouin villages; willing to join coalitions. First Arab party in a governing coalition (Bennett–Lapid, June 2021 to mid-2022).
+- **Joint List (11 seats):** Hadash (socialist, Arab-Jewish, two states), Ta'al (Arab nationalist, Ahmad Tibi), Balad (Palestinian nationalist, "state for all its citizens").
+- None is openly tied to Hamas; both camps condemn attacks on civilians but decline to formally label Hamas a terrorist group.
+- 2026 election: record ~80% Arab turnout, 19 seats combined. Netanyahu's bloc ~53 seats, Jewish-led opposition ~48, so Arab parties hold the balance [@aljazeera2026election].
+
+## Why Jewish-Led Parties Keep Their Distance
+
+- Arab parties are non-Zionist and back a Palestinian state.
+- Refusal to label Hamas a terrorist group; Balad's anti-Zionist platform.
+- Right-wing parties reject Arab partners outright; centre-right leaders such as Bennett and Lieberman pledge "Zionist-only" governments; the centre-left is more open.
+- Critics call the boycott a sign that Arab citizens are treated as second-class.
+
+## The Bennett–Lapid Coalition Collapse
+
+- Eight parties plus Ra'am held a bare 61 of 120 seats.
+- April 2022: a Yamina member defected over religious rules, erasing the majority.
+- June 2022: the coalition failed to renew the law applying Israeli law to West Bank settlers; the government dissolved itself. Netanyahu won the November 2022 election.
+
+## Citizenship, Religion and the Liberal-State Comparison
+
+- **Law of Return:** any Jew, convert, person with a Jewish grandparent, or their spouse can become a citizen, with no need for ancestral ties to the land. No equivalent for Arabs; 1948 refugees have no right of return.
+- **Family unification:** since 2003 (permanent since 2022), spouses from the West Bank, Gaza and some enemy states are largely barred from citizenship.
+- **Marriage:** no civil marriage. Religious courts control marriage and divorce, so there are no interfaith or same-sex weddings inside Israel; Orthodox rules apply to Jews; a Jewish divorce requires the husband's consent (agunot). Marriages performed abroad are recognized.
+- **Other religion-state issues:** ultra-Orthodox draft exemptions, limited Shabbat public transport, rabbinate control of conversion.
+- **Voting in practice:** equal legal rights, but repeated attempts to ban Arab parties, 2019 hidden cameras at Arab polling stations, distant polling for unrecognized Bedouin villages, and post-election fraud claims.
+- **Against Locke, Hume and Jefferson:** free elections, courts and press fit the liberal model; no written constitution, a Jewish state identity, religious control of marriage and the occupation depart from it. V-Dem downgraded Israel to "electoral democracy" in 2024 [@vdem2024israel]; Freedom House rates it Free (73/100) [@freedomhouse2026israel].
+
+## Critiques of Second-Class Treatment
+
+Arab citizens have equal voting and legal rights on paper. The critiques below, raised by Arab citizens, Israeli rights groups such as Adalah, ACRI and Sikkuy-Aufoq, and some Jewish Israeli scholars, focus on how laws, budgets and institutions work in practice. A state inquiry, the Or Commission (2003), set up after police killed 13 Arab citizens in October 2000, itself found long-standing government neglect and discrimination toward Arab citizens [@orcommission2003].
+
+- **Legal definition of the state:** The 2018 Nation-State Law says national self-determination in Israel belongs only to the Jewish people, downgraded Arabic from an official language to a "special status", and calls Jewish settlement a national value [@knesset2018nationstate]. Supporters say it is symbolic and that equal rights are protected in other laws; the Supreme Court upheld it in 2021.
+- **Citizenship without shared nationality:** The population registry records a "nationality" such as Jewish or Arab rather than "Israeli". The Supreme Court rejected a request to register an Israeli nationality in 2013. The flag, anthem and national holidays are built around Jewish identity, and Independence Day coincides with what Palestinians mark as the Nakba.
+- **Land and housing:** Roughly 93% of land is owned by the state or the Jewish National Fund, whose land was historically reserved for Jews. A 2011 law lets admissions committees in hundreds of small towns screen newcomers for "social suitability", which critics say keeps Arabs out. Apart from Bedouin towns, almost no new Arab towns have been built since 1948, while Arab towns often lack approved master plans. That leaves many families building without permits and facing fines or demolition, stepped up under the 2017 Kaminitz Law.
+- **Negev Bedouin and unrecognised villages:** Dozens of villages, home to tens of thousands of Bedouin citizens, are not legally recognised, so they lack paved roads, mains water, electricity and full services. The state says the homes are built illegally on state land and offers relocation to recognised towns. Adalah, citing government figures, says more than 14,000 structures have been demolished since 2023, and several villages have been razed entirely [@adalah2026naqab; @mccarthy2025bedouin; @sharon2024bedouin].
+- **Budgets and services:** Arab towns cluster at the bottom of the government's socioeconomic rankings and have historically received less per resident for schools, infrastructure and policing. Arab children mostly attend a separate Arabic-language school system. Five-year investment plans (2015 and 2021) narrowed some gaps, but critics say parts were cut or frozen after 2023.
+- **Policing and crime:** Arab communities face a far higher murder rate. 2025 was the deadliest year on record, with 252 Arab citizens killed, and 2026 is running higher. Murder clearance rates in Arab communities are roughly 10–15%, compared with over 70% for Jewish victims [@summers2026homicides]. Critics call this state neglect; the government and others also point to organised crime, clan feuds and witnesses' reluctance to cooperate [@sherman2026crime].
+- **Benefits tied to military service:** Since most Arab citizens are exempt from the draft, they miss veterans' grants, some housing and tuition benefits, and army networks that feed into jobs, especially in tech and security. Civic national service (Sherut Leumi) offers many of the same benefits, but only a minority take it up.
+- **Jobs and representation:** Arab citizens are underrepresented in the senior civil service, the security sector and high-tech, even as they are heavily represented in medicine and pharmacy.
+- **Speech and political participation:** The 2011 "Nakba Law" lets the state cut funding to bodies that mark Independence Day as a day of mourning. A 2016 law allows the Knesset to expel a member for backing armed struggle or racism. Arab parties and candidates are repeatedly challenged at the Central Elections Committee, though the Supreme Court has usually reinstated them. After October 7, 2023, many Arab citizens were arrested, suspended from universities or fired over social media posts, which rights groups say chilled ordinary speech.
+- **Broader labels:** Sociologist Sammy Smooha has called Israel an "ethnic democracy", democratic but with a dominant Jewish majority [@smooha1997ethnic]. Human Rights Watch (2021), Amnesty International (2022) and the Israeli group B'Tselem went further [@hrw2021threshold; @amnesty2022apartheid; @btselem2021apartheid] and used the term apartheid, mostly about the occupied territories; Israel and many of its supporters strongly reject that label.
+
+**Counterpoints and other views**
+
+- Arab citizens vote, sit in the Knesset, serve as judges including on the Supreme Court, and an Arab party joined the governing coalition in 2021.
+- Many gaps stem in part from socioeconomic factors, and government investment plans have raised Arab higher-education and employment rates.
+- Surveys often find that most Arab citizens feel some sense of belonging in Israel and prefer to stay, even while reporting discrimination.
+- Supporters of the current system argue that a Jewish character is the purpose of the state, as other nation-states have a majority identity, and that security concerns justify some measures.
+
+Sources: [@summers2026homicides; @sherman2026crime; @adalah2026naqab; @sharon2024bedouin].
+
+## Arab-Led Parties: Leaders, Platforms and Acceptance
+
+| Party | Leader | Seats (2026) | Platform | Coalition stance |
+|---|---|---|---|---|
+| Ra'am (United Arab List) | Mansour Abbas | 8 | Socially conservative Islamist; crime, budgets, housing, Bedouin villages; accepts Israel's Jewish character as a fact | Wants to join a coalition |
+| Hadash (Joint List) | Yousef Jabareen (Joint List chair) | Joint List: 11 | Socialist, Arab-Jewish, two states, equality | Outside support with conditions |
+| Ta'al (Joint List) | Ahmad Tibi | (in Joint List) | Arab nationalist | Outside support with conditions |
+| Balad (Joint List) | Sami Abu Shehadeh | (in Joint List) | Palestinian nationalist; "state for all its citizens" | Opposes backing any Zionist-led coalition |
+
+- Both Arab parties recommended Gadi Eisenkot, who received the mandate to form a government on November 8, 2026.
+
+### Acceptance by Jewish Israelis
+
+- Likud and the far right reject Arab partners; Likud alleged the Arab parties "stole" the election.
+- Centre-right leaders (Bennett, Lieberman) have pledged "Zionist-only" governments; the centre-left is more open.
+- University of Haifa poll (2026): among anti-Netanyahu-bloc voters, 28% back an Arab party in government even if not needed, and another 28% only if there is no alternative [@etiel2026haifa].
+- Nearly 50,000 Israelis joined a post-election campaign for a government backed by Arab parties.
+- Among Arab citizens, roughly 59–77% support an Arab party joining the coalition, depending on the poll.
+
+## Jewish-Arab Civil Society
+
+- **The Abraham Initiatives** and **Sikkuy-Aufoq**: advocacy for a shared and equal society.
+- **Standing Together**: grassroots Jewish-Arab movement.
+- **Neve Shalom–Wahat al-Salam**: a mixed Jewish-Arab village.
+- **Givat Haviva**: Center for Shared Society.
+- **Hand in Hand**: network of bilingual Jewish-Arab schools.
+- **Academic centers**: University of Haifa's Jewish-Arab Center and Tel Aviv University's Konrad Adenauer Program.
+- Most seek equal citizenship and partnership rather than separate self-rule. No single figure measures how many Israelis share these views; strong Jewish support for full partnership appears to be a minority, while most Arab citizens support it.
+
+Sources: [@spraragen2026explainer; @etiel2026haifa; @spraragen2026partnership; @aljazeera2026election].

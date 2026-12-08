@@ -1,0 +1,124 @@
+# Religion and Identity {#sec-religion}
+
+## Streams Within Judaism and Their Politics
+
+Jewish identity is not one thing. It mixes religion, peoplehood and nationality, and Jews disagree sharply about how much each should count. Those disagreements shape Israeli politics and views on a Palestinian state.
+
+### An Old Argument: Maccabees and Hellenists
+
+- **The history (c. 167–160 BC):** Under the Seleucid Greek empire, some Jews (the Hellenists) adopted Greek names, education and customs, and some priestly elites loosened observance. When King Antiochus IV banned core Jewish practices and desecrated the Temple, the priest Mattathias and his sons, led by Judah Maccabee, revolted. They rededicated the Temple (the origin of Hanukkah) and founded the Hasmonean dynasty.
+- **More than a revolt:** It was partly a war against a foreign empire and partly a Jewish civil war over identity. Historians note the Hasmoneans themselves later adopted many Greek ways.
+- **A lasting political symbol:** "Maccabees versus Hellenists" is still used to cast one side as loyal guardians of identity and the other as assimilators. Netanyahu and others have used it against opponents; critics say this brands fellow Jews as traitors, while supporters see it as defending national identity.
+
+### Religious Streams in Israel
+
+Almost all Israeli Jews place themselves in one of four groups. Among Jewish adults aged 20+, as of Rosh Hashanah 2026 (Central Bureau of Statistics) [@druckman2026population]:
+
+| Group | Share | In brief |
+|---|---|---|
+| Hiloni (secular) | 39.6% | Largest group; mostly sees Jewishness as nationality and culture; favours separating religion and state |
+| Masorti (traditional) | 35.8% (21.8% "not very religious", 14.0% "traditional-religious") | Keeps customs such as Shabbat dinner and holidays without strict observance; disproportionately Mizrahi; often pluralistic |
+| Dati (religious / Modern Orthodox, incl. Religious Zionists) | 12.4% | Observant and engaged with modern society; serves in the army; the base of the settler movement |
+| Haredi (ultra-Orthodox) | 11.5% | Strictly observant, largely separate communities centred on Torah study; fastest-growing group |
+
+- **Religion and state:** Haredi and Dati Jews mostly want the state to promote religious values, while secular Jews strongly favour separation. This drives fights over marriage law, Shabbat, conversion and the Haredi draft exemption.
+- **Identity first:** Most secular Jews see themselves as Israeli first and Jewish second; most Orthodox Jews say the reverse.
+- **Movement between groups:** About one in five Israeli Jews (22%) has moved from one group to another since childhood, more often toward less observance; Haredim keep the most members [@lesage2025switching].
+
+### Denominations, Mostly in the Diaspora
+
+- **Orthodox:** Accepts Jewish law (halakha) as binding. Includes Modern Orthodox and the Haredi world, itself split into Hasidic courts (such as Chabad, Satmar and Ger), Lithuanian-style "Litvish" yeshiva communities, and Sephardi Haredim (represented in Israel by Shas).
+- **Conservative (called Masorti abroad):** Treats Jewish law as binding but able to evolve.
+- **Reform:** The largest stream among American Jews; sees tradition as a guide rather than binding law; egalitarian.
+- **Reconstructionist and Humanistic:** Smaller movements that treat Judaism mainly as an evolving civilisation or culture.
+- **In Israel:** The Orthodox Chief Rabbinate controls marriage, divorce and conversion, so Reform and Conservative rabbis have limited official standing there. Recognition of these movements, including prayer at the Western Wall, is a recurring strain between Israel and much of American Jewry.
+- **US Jews (Pew, 2020, approximate):** roughly 37% Reform, 17% Conservative, 9% Orthodox and about a third with no denomination [@pew2021jewishamericans].
+
+### Ethnic Communities
+
+- **Ashkenazim:** From Central and Eastern Europe; dominated Israel's founding Labour elite.
+- **Sephardim and Mizrahim:** From Spain's diaspora and from the Middle East and North Africa. Many arrived in the 1950s and felt marginalised by the Ashkenazi establishment, which helped Likud win power in 1977.
+- **Others:** Ethiopian Jews (Beta Israel) and about a million immigrants from the former Soviet Union, who are largely secular.
+
+### Strands of Zionism and Non-Zionism
+
+- **Political and Labour Zionism:** Theodor Herzl's movement was largely secular, treating Jews as a nation needing a state. Labour Zionists added socialism: kibbutzim, the Histadrut labour federation, and David Ben-Gurion's governments, which led Israel for its first 29 years.
+- **Revisionist Zionism:** Ze'ev Jabotinsky's nationalist, free-market and security-focused stream; the ancestor of Likud.
+- **Religious Zionism:** Sees the state and the land as part of a divine redemption. After 1967, Rabbi Zvi Yehuda Kook's followers made settling the West Bank a religious mission (Gush Emunim). Today's Religious Zionism party is its most hardline political voice.
+- **Haredi non-Zionism:** Mainstream Haredi parties (Shas, United Torah Judaism) work within the state for religious funding and autonomy, and are often less driven by "Greater Israel" ideology, though their voters have moved right.
+- **Haredi anti-Zionism:** Groups such as Satmar Hasidim and the small Neturei Karta reject a Jewish state before the Messiah on theological grounds.
+- **Liberal and post-Zionist voices:** Some on the Israeli and diaspora left argue for a state that is less defined by Jewish identity, or for one state with equal rights.
+
+### How This Maps onto Politics and the Two-State Question
+
+- **Voting:** In Israel Democracy Institute data from 2022–23, about 97% of Haredi voters, 80% of national-religious voters and two-thirds of traditional voters backed parties in Netanyahu's coalition. Secular voters lean toward centrist and centre-left parties [@feierberg2026idi].
+- **Two states:** Support tends to fall as religiosity rises. It is highest among secular and left-leaning Jews and lowest among Religious Zionists and settlers (see @sec-public-opinion, where only about 8% of settlers back two states).
+- **Diaspora:** Liberal-stream American Jews are on average more supportive of a two-state outcome and more critical of settlements than Israeli Jews, while Orthodox Americans lean closer to the Israeli right.
+- **The modernisers-versus-traditionalists debate is internal:** Critics argue some religious-nationalist strands put land and group identity above pluralism and equal rights for non-Jews. Others point out that Jewish life has repeatedly modernised, through Reform, secular Zionism and today's large secular majority. It also matters to keep criticism of particular movements or policies separate from claims about Jews as a whole, since "Jews won't adapt or belong" has a long history as an antisemitic trope.
+
+*Note: Percentages are approximate and depend on how surveys define each group.*
+
+Sources: [@druckman2026population; @pew2016israel; @lesage2025switching; @feierberg2026idi; @eichner2023traditional].
+
+## Sunni and Shia Islam
+
+Almost all Muslims in Israel and the Palestinian territories are Sunni. The Sunni–Shia divide still matters for the conflict, because it shapes regional alliances: Iran, the leading Shia power, backs Hezbollah and the Houthis (Shia) as well as Hamas (Sunni), while Sunni-led Saudi Arabia, the UAE and Egypt are its main rivals.
+
+### Origins of the Split
+
+- **632 AD – Succession:** When the Prophet Muhammad died, his followers disagreed over who should lead. Most backed his companion and father-in-law **Abu Bakr**, chosen by community leaders; they became the **Sunnis** (from *ahl al-sunna*, "people of the Prophet's tradition"). A minority held that leadership belonged to Muhammad's family, through his cousin and son-in-law **Ali**; they became the **Shia** (from *Shi'at Ali*, "the party of Ali").
+- **656–661 – Ali's caliphate:** Ali became the fourth caliph, but civil war followed and he was assassinated. Power passed to the Umayyad dynasty under **Muawiya**.
+- **680 – Karbala:** Ali's son **Hussein** and a small band were killed at Karbala, in today's Iraq, by forces of Muawiya's son **Yazid**. Hussein's martyrdom became the defining story of Shia identity, mourned every year on **Ashura**.
+- **Later development:** Most Shia ("Twelvers") follow a line of 12 Imams descended from Ali, the last of whom, the Mahdi, they believe is hidden and will return. Shia Islam developed a clerical hierarchy, with ayatollahs as guides for believers. Sunni Islam has no comparable central clergy and draws authority from scholars and four schools of law. Smaller branches include the Zaydis (Yemen) and Ismailis; the Druze and Alawites grew out of Shia Islam but are usually treated as distinct.
+- **Shared core:** Both accept the Quran, the Prophet, the five daily prayers, Ramadan fasting and the Hajj pilgrimage. Sunnis are about 85–90% of the world's Muslims.
+
+### Where Arab States Fall
+
+| Country | Majority | Notes |
+|---|---|---|
+| Saudi Arabia | Sunni | Shia minority of roughly 10–15%, mainly in the oil-rich Eastern Province |
+| Egypt, Jordan, Palestinians, North Africa | Sunni | Nearly all Sunni |
+| Syria | Sunni (about 70%) | The Assad family, who ruled until December 2024, came from the Alawite minority |
+| UAE, Qatar | Sunni | Small Shia minorities |
+| Kuwait | Sunni | Shia about a quarter to a third of citizens |
+| Oman | Ibadi | A third branch, distinct from both Sunni and Shia |
+| Iraq | Shia (about 60–65%) | Sunni-led under Saddam Hussein; Shia-led governments since 2003 |
+| Bahrain | Shia (majority) | Ruled by a Sunni royal family |
+| Lebanon | Mixed | Roughly a third each Sunni, Shia and Christian; no census since 1932; Hezbollah is Shia |
+| Yemen | Sunni (narrow) | Large Zaydi Shia minority, which includes the Houthis |
+
+Iran (about 90% Shia) is Persian, not Arab. Turkey is mainly Sunni; Azerbaijan is mainly Shia.
+
+### Naming Conventions
+
+**Traditional Arabic name parts**
+
+- **Ism:** the given name, such as Muhammad or Fatima.
+- **Nasab:** lineage, using *ibn* or *bin* ("son of") or *bint* ("daughter of"). Today many people simply list their father's and grandfather's names after their own.
+- **Kunya:** an honorific naming one's eldest child, such as *Abu Ahmad* ("father of Ahmad") or *Umm Ahmad* ("mother of Ahmad"). Many Palestinian leaders were known this way, such as Yasser Arafat (Abu Ammar) and Mahmoud Abbas (Abu Mazen).
+- **Nisba:** a surname from a place, tribe or trade, such as *al-Masri* ("the Egyptian") or *al-Khalili* ("from Hebron").
+- **Abd al- names:** "servant of" plus one of God's names, such as Abdullah or Abd al-Rahman.
+
+**Names shared by Sunnis and Shia**
+
+- **Muhammad** (and Ahmad, Mahmoud, Mustafa) is the most common name across the Muslim world.
+- **Ali, Hassan, Hussein and Fatima** are especially beloved by Shia because they are the Prophet's family, but they are also common among Sunnis. Jordan's late King Hussein and Saddam Hussein were both Sunni.
+
+**Names more associated with Shia**
+
+- "Servant of" names using a figure from the Prophet's family rather than God, such as *Abd al-Hussein*, *Abd al-Zahra* or *Abd al-Amir*. Many Sunnis reject these on religious grounds, so they are strong Shia markers.
+- Names and titles of later Imams, such as *Kadhim*, *Ridha/Reza*, *Baqir*, *Sadiq*, *Taqi* and *Mahdi*, and *Zahra*, a title of Fatima. Some, like Jafar and Abbas, are also used by Sunnis.
+
+**Names more associated with Sunnis**
+
+- Names of the first caliphs and companions whom Shia regard as having passed over Ali: *Abu Bakr*, *Umar (Omar)* and *Uthman (Osman)*, along with *Aisha*, the Prophet's wife who fought against Ali.
+- *Muawiya* and *Yazid*, which most Shia avoid entirely because of Karbala.
+- During Iraq's sectarian violence in 2006–07, some men named Umar were killed for their name, and others changed names or carried false IDs.
+
+**Other communities**
+
+- Arab Christians often use names such as *George*, *Elias*, *Hanna* (John), *Boulos* (Paul), *Mariam* or *Nicola*, alongside neutral Arabic names.
+- Druze names are often neutral Arabic names, such as *Salman*, *Kamal* or *Akram*.
+- Many popular names, such as Rami, Samir, Karim, Layla or Nadia, are shared across faiths, so a name alone is not a reliable guide to someone's religion or sect.
+
+*Note: Population shares are approximate; several countries have no recent census by sect.*

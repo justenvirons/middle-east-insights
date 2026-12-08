@@ -1,0 +1,83 @@
+project:
+  type: book
+  output-dir: _book
+
+book:
+  title: "Middle East Insights"
+  subtitle: "Israelis, Palestinians and the Search for Two States"
+  author:
+    - name: C. Scott Smith
+      degrees: [PhD, AICP]
+      roles: editor
+  date: 2026-12-08
+  date-format: long
+  repo-url: https://github.com/justenvirons/middle-east-insights
+  repo-subdir: book
+  search: true
+  # A top navbar gives phones a hamburger (three-line) button that opens
+  # the chapter list; the sidebar holds the chapters and this page's TOC.
+  navbar:
+    background: primary
+    search: true
+    left:
+      - text: "Preface"
+        href: index.qmd
+      - text: "Chapters"
+        menu:
+          - history.qmd
+          - geography.qmd
+          - settlements.qmd
+          - war-accountability.qmd
+          - public-opinion.qmd
+          - arab-citizens.qmd
+          - citizenship.qmd
+          - religion.qmd
+          - outlook.qmd
+      - text: "References"
+        href: references.qmd
+  chapters:
+    - index.qmd
+    - part: "History and Geography"
+      chapters:
+        - history.qmd
+        - geography.qmd
+    - part: "The Conflict Today"
+      chapters:
+        - settlements.qmd
+        - war-accountability.qmd
+        - public-opinion.qmd
+    - part: "Israeli Society and Identity"
+      chapters:
+        - arab-citizens.qmd
+        - citizenship.qmd
+        - religion.qmd
+    - part: "The Way Forward"
+      chapters:
+        - outlook.qmd
+    - references.qmd
+
+# Label the book's author line "Editor" rather than "Author".
+language:
+  title-block-author-single: "Editor"
+  title-block-author-plural: "Editors"
+
+bibliography: references.bib
+link-citations: true
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    include-after-body: mobile-toc.html
+    # Quarto hides the page TOC on phones; mobile-toc.html adds a collapsible
+    # "On this page" box there instead. The chapter list opens from the
+    # navbar's hamburger button or the sidebar toggle.
+    toc: true
+    toc-depth: 3
+    toc-location: left
+    toc-title: "On this page"
+    link-external-newwindow: true
+  pdf:
+    documentclass: scrreprt
+    toc: true
+    geometry: margin=1in

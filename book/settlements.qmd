@@ -1,0 +1,84 @@
+# West Bank Settlements: Growth, Approval and Violence {#sec-settlements}
+
+Settlements are Israeli civilian communities built in territory Israel captured in 1967. Most of the world, including the UN Security Council (Resolution 2334, 2016), the EU and the ICJ (2024 advisory opinion), considers them illegal under the Fourth Geneva Convention [@unsc2016res2334; @icj2024opinion], which bars an occupying power from moving its own civilians into occupied land. Israel disputes this, arguing that the West Bank had no recognised sovereign before 1967, that Jews have deep historic and religious ties to the land, and that residents move there voluntarily. In 2019 the first Trump administration said it no longer viewed settlements as inherently inconsistent with international law.
+
+## Population Over Time
+
+Settler numbers in the West Bank (excluding East Jerusalem), based on Israeli Central Bureau of Statistics data and settler-council estimates:
+
+| Year | Settlers | Context |
+|---|---|---|
+| 1970 | ~1,500 | Early Labor-government settlements, mostly in the Jordan Valley and Gush Etzion |
+| 1977 | ~5,000 | Likud comes to power and begins building across the central hills |
+| 1980 | ~12,400 | Rapid growth under Begin |
+| 1990 | ~76,000 | Suburban "commuter" settlements near Jerusalem and Tel Aviv |
+| 1993 | ~110,000–136,000 | Oslo Accords signed |
+| 2000 | ~200,000 | Population nearly doubles during the Oslo years |
+| 2005 | ~250,000 | Gaza settlements evacuated |
+| 2010 | ~304,000 | Large ultra-Orthodox towns drive growth |
+| 2016 | ~406,000 |  |
+| 2020 | ~463,000 |  |
+| 2023 | ~503,000 | Current government takes office (late 2022) |
+| 2026 | ~541,000 | About 5% of Israel's population |
+
+- **East Jerusalem:** A further roughly 220,000–246,000 Israelis live in East Jerusalem neighbourhoods beyond the Green Line, bringing the total to about 750,000.
+- **Growth rate:** Settler numbers roughly doubled over the past 20 years, adding 10,000–15,000 people a year. Settlements have long grown faster than Israel as a whole, partly because of high birth rates in ultra-Orthodox and religious-nationalist communities.
+- **Who settlers are:** Roughly a third are ultra-Orthodox (Haredi), concentrated in Modi'in Illit and Beitar Illit, who often move for cheaper housing rather than ideology. Others are secular suburban commuters (for example in Ma'ale Adumim and Ariel) and religious-nationalists, who make up most of the residents of small hilltop settlements deep inside the West Bank.
+- **Size of the enterprise:** About 147 official settlements and more than 200 outposts. Peace Now and Kerem Navot estimate the housing plans advanced in 2023–2025 could eventually add 160,000–200,000 more settlers.
+
+## How Settlements Are Approved
+
+Building a settlement or expanding one goes through several stages. Each stage is a chance for the government to speed things up or slow them down, which is why watchdog groups track every step.
+
+1. **Government decision:** The cabinet or security cabinet decides to establish a new settlement or formally recognise an outpost. Since 2023 these decisions have come in large batches: 9 in February 2023, 5 in June 2024, 54 in 2025 (a record) and 34 in March 2026. About half of 2025's approvals legalised outposts that already existed.
+2. **Land allocation:** Israel declares land as "state land" or assigns it to a settlement's municipal jurisdiction. In 2025 the government gave jurisdiction areas to 27 new settlements and enlarged the boundaries of 69 others.
+3. **Planning (Higher Planning Council):** Plans go to the Higher Planning Council of the Civil Administration, the Israeli military body that governs Area C. A plan is first approved for "deposit," which opens a period for public objections, and later for "validation," its final approval.
+4. **Tenders:** For government-backed projects, the Housing Ministry and Israel Land Authority issue tenders inviting contractors to bid. Some private projects skip this stage.
+5. **Building permits and construction:** Local settlement councils issue permits and construction begins, often years after planning approval.
+
+**What has changed recently**
+
+- **Civilian control:** Under the coalition agreement of late 2022, Finance Minister Bezalel Smotrich was also made a minister in the Defence Ministry, with authority over civilian affairs in the West Bank through a new Settlement Administration. Critics describe this as a shift from military to civilian rule that amounts to de facto annexation; supporters see it as normalising Israeli life there.
+- **Faster planning:** The defence minister used to allow the Higher Planning Council to meet about four times a year. Since November 2024 it has met weekly, approving hundreds of units at each session. Peace Now argues this is designed to draw less attention.
+- **Record numbers of housing units:** 12,349 units were advanced in 2023 and 9,884 in 2024. In 2025 the figure jumped to 27,941, more than double the previous record, plus 9,629 units in tenders and 35,370 more in East Jerusalem [@peacenow2026summary]. By late 2026 about 8,000 units had been advanced for the year.
+- **E1:** The long-frozen E1 plan of 3,401 homes between Jerusalem and Ma'ale Adumim received final approval in August 2025, with tenders following in December 2025.
+- **Outposts and "farms":** Outposts are built without government approval. Peace Now counted 86 new ones in 2025, including 60 small "agricultural farms" whose herds and fences can control large areas of grazing land. Many are later legalised. In 2023 the Knesset also repealed the part of the 2005 Disengagement Law that barred Israelis from four evacuated sites in the northern West Bank, opening the way to return to places like Homesh and Sa-Nur.
+- **Political outlook:** Israeli opposition leader Gadi Eisenkot, who was close to forming a new government in early December 2026, has condemned settler violence and pledged to prosecute those responsible. How a new government would handle settlement approvals is not yet clear.
+
+## Settler Violence
+
+Settler violence means attacks by Israeli civilians, usually from settlements or outposts, on Palestinians and their property. It has risen sharply since 2023 and 2026 is on track to be the worst year on record.
+
+**Scale**
+
+- OCHA, the UN's humanitarian office, recorded about six settler attacks a day causing casualties or property damage in 2026, the highest rate since it began tracking settler violence in 2006. By August the UN had counted more than 1,430 incidents affecting about 260 Palestinian communities [@toi2026unsettler].
+- The Israeli military's own figures show 867 incidents of "nationalist crime" by settlers in 2025, up from 682 in 2024.
+- OCHA counted at least 15 Palestinians killed by settlers by late July 2026, on pace to pass the previous record of 16 in 2023. Many more Palestinians are killed by Israeli forces in the West Bank, and the two can be hard to separate.
+- Human Rights Watch found that settler violence has fully or partly displaced 107 Palestinian communities, about 5,900 people, since January 2023, mainly herding and Bedouin hamlets in Area C [@hrw2026settler].
+- The conflict data group ACLED found that about half of 2026's settler attacks happened within 3 km of a newly established farming outpost, showing how outposts and violence spread together [@khdour2026acled].
+- Violence also runs the other way: OCHA recorded 17 Israelis killed in the West Bank by Palestinians between January 2025 and January 2026 [@ocha2026westbank], and Palestinian shooting and ramming attacks remain a central Israeli security concern.
+
+**Kinds of violence**
+
+- Arson of homes, cars, mosques, churches and fields.
+- Uprooting and burning olive trees, and attacks on farmers during the autumn olive harvest.
+- Physical assaults, sometimes with clubs or firearms, and in some cases killings.
+- Grazing herds on Palestinian farmland, blocking access to land and water, and stealing livestock, often to push herding communities out.
+- Night raids, threats and harassment, sometimes alongside or with the support of soldiers. After October 7, 2023, the army called up about 5,500 settler reservists into local defence battalions, which critics say blurred the line between settlers and soldiers.
+- Attacks on journalists, activists and diplomats. In October 2026, settlers attacked a group of European diplomats near Taybeh who were visiting olive harvesters.
+- **Accountability:** Arrests are uncommon and convictions rarer. Israeli leaders including Netanyahu have condemned specific attacks, while critics say the government's support for outposts and its weak enforcement encourage the violence.
+
+## Attacks on Christian Communities (December 2026)
+
+- **What happened:** Early on December 1, 2026, Israeli settlers attacked three Christian sites:
+  - **Taybeh:** Settlers set fire to the St. George Melkite Greek Catholic Church using burning tires, causing heavy damage, and sprayed graffiti including "religious war" in Hebrew. Taybeh, northeast of Ramallah, is the only fully Christian village left in the West Bank.
+  - **Aboud:** Attackers tried to burn the Latin (Roman Catholic) parish church, covered its walls with graffiti and set the priest's car on fire.
+  - **St. Chariton (Faran) Monastery:** This Orthodox monastery, founded around 330 AD in the Judean desert, was vandalised and its icons sprayed with paint.
+- **Response in Israel:** No arrests had been made as of December 1. Netanyahu condemned the attacks as shameful, the army said they damaged Israel's standing, Israel's chief rabbis called them a desecration of God's name, and the Foreign Ministry pledged about 1 million shekels (around \$300,000) to restore the Taybeh church [@yohanan2026churches]. US Ambassador Mike Huckabee called the perpetrators "Israeli terrorists" and urged prison sentences.
+- **The Pope's comments:** At his general audience on Wednesday, December 2, Pope Leo XIV condemned the attacks as "racist and anti-Christian" and called for Christians and all Palestinians to be guaranteed freedom of worship and the right to live in peace on their land [@toi2026pope; @reuters2026pope]. The language was unusually blunt for Leo, who had mostly limited himself to general appeals for peace on this conflict.
+- **Earlier incidents:** In July 2025, local church leaders accused settlers of starting a fire near Taybeh's fifth-century Church of St. George and its cemetery (an Israeli investigation later questioned parts of that account). Christian leaders in Jerusalem have also reported years of harassment, including spitting at clergy and vandalism of church property.
+- **Context:** Palestinian Christians are a small and shrinking community, numbering in the tens of thousands across the West Bank, Gaza and East Jerusalem. Church leaders say pressure from settlers, economic hardship and emigration all threaten their future in the land where Christianity began.
+
+*Note: Figures come from different monitors (Israeli government, UN, Peace Now, human rights groups) and are approximate; the parties often dispute details of specific incidents.*
+
+Sources: [@jvl2026settlements; @peacenow2026summary; @peacenow2025monitor; @eu2026settlements; @toi2026unsettler; @hrw2026settler; @khdour2026acled; @ocha2026westbank; @siddiqui2026churches; @yohanan2026churches; @toi2026pope; @reuters2026pope].

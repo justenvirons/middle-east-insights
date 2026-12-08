@@ -1,0 +1,108 @@
+# Geography of Israel and the Palestinian Territories {#sec-geography}
+
+The land between the Jordan River and the Mediterranean is small: roughly the size of New Jersey. Israel within its pre-1967 lines covers about 20,800 km². The West Bank (including East Jerusalem) is about 5,860 km², and the Gaza Strip about 365 km². Many of the most important lines and zones were drawn as temporary arrangements but have lasted for decades. Terminology itself is contested: Israel officially calls the West Bank "Judea and Samaria" and some Israelis describe it as "disputed" territory, while the UN, the ICJ and most governments call the West Bank, East Jerusalem and Gaza "occupied Palestinian territory."
+
+## Key Zones at a Glance
+
+| Area | Established | Who controls it | Approx. size |
+|---|---|---|---|
+| Green Line (1949 Armistice Line) | 1949 armistice agreements | Boundary between Israel and the territories it captured in 1967 | — |
+| West Bank Area A | Oslo II, September 1995 | Palestinian Authority: civil affairs and security | ~18% of West Bank |
+| West Bank Area B | Oslo II, September 1995 | PA civil affairs; Israeli security control | ~21–22% |
+| West Bank Area C | Oslo II, September 1995 | Israel: civil affairs and security | ~61% |
+| Hebron H1 / H2 | Hebron Protocol, January 1997 | H1: PA (~80% of city); H2: Israel (~20%) | City of Hebron |
+| Separation barrier and seam zone | Construction began 2002 | Israel | Barrier ~700 km planned |
+| East Jerusalem | Captured 1967; Israeli law applied 1967; Jerusalem Law 1980 | Israel (annexation not recognised by most countries) | ~70 km² added to city |
+| E1 corridor | Planned since 1990s; final approval August 2025 | Israel (Area C) | ~12 km² |
+| Gaza "Yellow Line" zone | October 2025 ceasefire | Israeli military, expanding since | ~53% at start; roughly 60–70% by late 2026 |
+| Golan Heights | Captured 1967; Israeli law applied 1981 | Israel | ~1,200 km² |
+
+## The Green Line and the Separation Barrier
+
+- **The Green Line (1949):** The armistice lines drawn after the 1948 war between Israel and Jordan, Egypt, Syria and Lebanon. It was never an agreed international border, but it is the reference point for the "1967 lines" that most two-state proposals use, with land swaps.
+- **The 1947 UN Partition lines:** Proposed separate Jewish and Arab states and an international Jerusalem. They were never implemented, but are historically important.
+- **The separation barrier (from 2002):** Built during the Second Intifada. Israel calls it a security fence and credits it with sharply reducing suicide bombings. Most of its route runs inside the West Bank rather than on the Green Line, and in 2004 the ICJ found it unlawful [@icj2004wall]. In some places it is a concrete wall; mostly it is fencing with patrol roads.
+- **The seam zone (from 2003):** West Bank land caught between the barrier and the Green Line. Palestinians who live or farm there generally need Israeli permits to stay or reach their land.
+
+## The West Bank
+
+The West Bank was part of Mandate Palestine, captured by Jordan in 1948, annexed by Jordan in 1950, and captured by Israel in the 1967 Six-Day War. Jordan gave up its claim in 1988. It has about 3 million Palestinians and over 500,000 Israeli settlers (excluding East Jerusalem). Major Palestinian cities include Ramallah (the PA's seat of government), Nablus, Hebron, Jenin, Bethlehem, Tulkarm, Qalqilya and Jericho.
+
+**Areas A, B and C (Oslo II, 1995)**
+
+- The Oslo II interim agreement, signed September 28, 1995, split the West Bank into three zones [@osloII1995] as a temporary, roughly five-year arrangement pending a final peace deal. The final deal never came, so the zones remain.
+- **Area A (~18%):** The main Palestinian cities. The PA handles civil affairs and policing. Since Operation Defensive Shield in 2002, the Israeli army has also conducted raids here as it sees fit.
+- **Area B (~21–22%):** About 440 Palestinian villages and their surrounding land. The PA runs civil affairs (schools, health, local government) while Israel keeps security control.
+- **Area C (~61%):** Everything else, including all settlements, most farmland and open land, nearly all of the Jordan Valley, and the main roads. Israel controls planning and security, and Palestinians rarely receive building permits there. It is the only contiguous part of the West Bank: Areas A and B are broken into well over 100 separate islands surrounded by Area C.
+- In 1995 Area C was initially about 72–74%. The 1998 Wye River Memorandum called for further Israeli withdrawals that would have reduced it to about 61%; only part of that was carried out before the process stalled.
+
+**Hebron: H1 and H2 (1997)**
+
+- The 1997 Hebron Protocol divided the city. H1 (about 80%) is under the PA. H2 (about 20%) includes the Old City and the Cave of the Patriarchs/Ibrahimi Mosque, a site holy to both Jews and Muslims, and remains under Israeli control.
+- Several hundred Israeli settlers live in H2 among tens of thousands of Palestinians, protected by Israeli soldiers. Movement restrictions there, including closed streets, are among the strictest in the West Bank.
+
+**The Jordan Valley**
+
+- A long strip along the Jordan River and Dead Sea making up close to 30% of the West Bank, almost all in Area C and lightly populated.
+- Israel has long described it as its security border to the east, and several Israeli leaders have proposed annexing it. Palestinians see it as essential farmland and the future state's border with Jordan.
+
+**Settlement Blocs, E1 and Outposts**
+
+- **Major blocs:** Clusters of large settlements close to the Green Line, such as Gush Etzion, Ma'ale Adumim, Ariel, Modi'in Illit and Beitar Illit. Past peace proposals (Camp David, Olmert, the Clinton Parameters) generally assumed Israel would keep most of these in exchange for land swaps.
+- **Isolated settlements:** Smaller communities deep inside the West Bank, often near Palestinian villages. Most of the new settlements approved since 2023 fall into this category or along the Jordan Valley.
+- **E1:** A roughly 12 km² area between East Jerusalem and Ma'ale Adumim. Israel began planning it in the 1990s, but construction was frozen for years under US and European pressure. In August 2025 Israel gave final approval for about 3,400 housing units, and a tender was issued with bids due in March 2026. Critics say it would cut the northern West Bank off from the southern half and from Jerusalem [@npr2025e1; @caner2026e1]. Israel's government argues it strengthens security and connects Ma'ale Adumim to the capital. Bedouin communities living in the area, including the Jahalin, face displacement.
+- **Outposts:** Settlements built without Israeli government authorisation. There are well over 100, many of them small farms; recent governments have retroactively legalised a number of them.
+- **Firing zones and nature reserves:** Large parts of Area C are designated military training zones or nature reserves, which limits both Palestinian building and, in principle, settlement.
+
+## East Jerusalem
+
+- **History:** Jordan held East Jerusalem, including the Old City, from 1948 to 1967, while Israel held West Jerusalem. Israel captured the east in 1967 and applied Israeli law there, while expanding the city's boundaries to take in about 70 km² of surrounding West Bank land and 28 Palestinian villages.
+- **Jerusalem Law (1980):** Israel declared "complete and united" Jerusalem its capital. The UN Security Council rejected this in Resolution 478, and most countries don't recognise the annexation. The US recognised Jerusalem as Israel's capital in 2017 and moved its embassy in 2018.
+- **Residents:** Palestinians make up roughly 40% of Jerusalem's population. Most hold Israeli permanent residency rather than citizenship, which can be revoked if they move away. Palestinians claim East Jerusalem as their future capital.
+- **Israeli neighbourhoods beyond the Green Line:** Areas such as Ramot, Pisgat Ze'ev, Gilo, Har Homa and French Hill house over 200,000 Israelis. Israel considers them ordinary city neighbourhoods; most of the world considers them settlements.
+- **The Old City (about 1 km²):** Divided into Muslim, Christian, Jewish and Armenian quarters. It contains the Temple Mount/Haram al-Sharif (the al-Aqsa Mosque and Dome of the Rock), the Western Wall and the Church of the Holy Sepulchre. Under a long-standing "status quo," a Jordanian-funded Islamic trust (the Waqf) runs the Temple Mount compound, and Jewish prayer there has traditionally been restricted; changes to that arrangement are a frequent flashpoint.
+- **Contested neighbourhoods:** Sheikh Jarrah and Silwan, near the Old City, have seen long legal battles over Jewish groups' claims to property and the eviction of Palestinian families.
+- **Beyond the barrier:** Some Palestinian neighbourhoods inside the city limits, such as Kafr Aqab and the Shuafat refugee camp, ended up on the West Bank side of the barrier, leaving them with poor municipal services.
+
+## The Gaza Strip
+
+- **Basics:** About 41 km long and 6–12 km wide, bordering Israel and Egypt. Before the war it had about 2.1–2.2 million people, most of them descendants of 1948 refugees, making it one of the most densely populated places in the world.
+- **History:** Egypt administered Gaza from 1949 to 1967 without annexing it. Israel captured it in 1967 and built 21 settlements (mainly the Gush Katif bloc in the south), which it evacuated in the 2005 disengagement. Hamas won elections in 2006 and took over Gaza by force in 2007, after which Israel and Egypt imposed a blockade.
+- **Governorates:** North Gaza, Gaza City, Deir al-Balah, Khan Younis and Rafah, from north to south.
+- **Refugee camps:** Eight official camps, including Jabalia, Beach (Shati), Nuseirat, Bureij, Maghazi, Deir al-Balah, Khan Younis and Rafah. They are dense urban neighbourhoods rather than tent camps.
+- **Perimeter buffer zone:** Even before the war, Israel enforced a restricted strip of a few hundred metres along the fence inside Gaza. It was greatly widened during the war that began in October 2023.
+- **Philadelphi Corridor:** A roughly 14 km strip along the Egypt–Gaza border. Israel handed it over after 2005, re-took it in May 2024 citing smuggling tunnels, and it became a sticking point in ceasefire talks.
+- **Netzarim Corridor:** An east–west military road built during the war that cut northern Gaza off from the south.
+- **Fishing limits:** Oslo allowed fishing out to 20 nautical miles; in practice Israel set limits that varied between about 3 and 15 miles.
+
+**The Yellow Line and Orange Line (2025–present)**
+
+- Under the US-brokered ceasefire, based on President Trump's 20-point plan, that took effect in October 2025, Israeli forces pulled back to a demarcation called the "Yellow Line," keeping control of about 53% of Gaza. Hamas and the civilian population were left in the western part of the Strip.
+- The line was marked with yellow concrete blocks, and it has since been moved westward in many places. Netanyahu said in May 2026 that Israel controlled 60%. OCHA put the restricted area at about 65% by June 2026, and the International Crisis Group estimated 65–70% by August [@haddad2026yellowline; @tixon2026yellowline].
+- In early 2026 the military also gave aid groups maps of an "orange line," a further restricted zone of roughly 11% of Gaza where humanitarian movements must be coordinated with the army [@reuters2026orangeline].
+- Israel describes the area near the line as a dangerous operational zone and says it is needed for security until Hamas disarms. Critics, including UN agencies and Palestinian officials, say it amounts to a creeping de facto annexation that crowds about 2.1 million people into roughly a third of the Strip. Hundreds of Palestinians have been killed near the lines since the ceasefire began.
+
+## The Golan Heights (for context)
+
+- Captured from Syria in 1967. Israel applied its law there in 1981, which most countries do not recognise; the US recognised Israeli sovereignty in 2019.
+- A UN-monitored buffer zone has separated Israeli and Syrian forces since 1974. After the fall of the Assad government in December 2024, Israeli troops moved into the buffer zone and some areas beyond it.
+- About 25,000 Israeli settlers and a similar number of Druze residents live there.
+
+*Note: Area percentages and Gaza control figures are approximate and vary by source; the Gaza lines in particular have shifted repeatedly.*
+
+Sources: [@wiki2026osloareas; @anera2023areas; @caner2026e1; @npr2025e1; @joy2026e1; @haddad2026yellowline; @reuters2026orangeline; @tixon2026yellowline].
+
+## Interactive Map and Open GIS Data
+
+An interactive Leaflet map, the [Israel–Palestine Open Atlas](https://claude.ai/artifact/5Qfynby3tcFEJ7SRo169j2), shows the zones described above as switchable layers. It also includes Knesset vote shares by area from 1992 to 2021, chosen from drop-down lists for election year and party bloc. Every layer is a GeoJSON file in WGS84, so it can be loaded the same way as TIGER/Line data (`sf::st_read()` in R or `geopandas.read_file()` in Python).
+
+| Layer | Source | Notes |
+|---|---|---|
+| Country, district and governorate boundaries | geoBoundaries (William & Mary), CC BY 4.0 | Israel's 6 districts and 15 sub-districts; 16 Palestinian governorates |
+| Green Line, Old City, pre-2023 Gaza buffer zone | B'Tselem, *Conquer and Divide* map data (GitHub: btselem/map-data) |  |
+| Oslo Areas A/B/C, barrier, settlements, outposts, E1, H1/H2, firing zones, Jerusalem border | B'Tselem main map (GitHub: btselem/main-map-geojson) | Settlement population 1996–2015 from Israel's Central Bureau of Statistics |
+| Gaza refugee camps | bothness/gaza-geojson (from OCHA/HDX) |  |
+| Knesset results by polling-station hexagon | Jacob Weinbren, Israel-Data (GitHub), from Central Elections Committee results | Elections 1992–2021; 2022 not included |
+
+- **Political geography:** Israel's districts aren't political units, but voting maps show clear patterns. Tel Aviv, Haifa and the coastal suburbs lean centre-left, Jerusalem, the periphery and the settlements lean right and religious, and Arab towns vote mainly for Arab-led lists.
+- **Gaps:** Gaza's 2025 "Yellow Line" and 2026 "Orange Line" are not yet available as open data. OpenStreetMap extracts (Geofabrik's israel-and-palestine file) and OCHA's datasets on the Humanitarian Data Exchange are good further sources.

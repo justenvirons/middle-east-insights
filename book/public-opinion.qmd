@@ -1,0 +1,82 @@
+# Public Opinion {#sec-public-opinion}
+
+## Palestinian Public Opinion: 2026 Polling Trends
+
+Recent polls show Palestinians turning toward diplomacy, electoral renewal and new political lists, and away from Hamas and the current Palestinian Authority leadership. Trust in Israel remains very low.
+
+### Governance and Elections
+
+- **Abbas:** 79% want President Mahmoud Abbas to resign [@psr2026poll97].
+- **Hamas:** support fell to 24%, down from 35% in the previous poll [@psr2026poll97].
+- **Elections:** Palestinian legislative elections were announced before the August poll, the first since 2006.
+- **New lists:** in October 2026, direct loyalty to the historical factions shrank, and support for independent lists and professional economic platforms surged [@psr2026election].
+
+### Diplomacy and Statehood (Joint Pulse Poll, September 2026)
+
+| Measure | 2024 | 2026 |
+|---|---|---|
+| Palestinian support for two states | 40% | 49% |
+| Support for the full peace package | 34% | 44% |
+| Faith in armed struggle | 61% | 47% |
+| Say October 7 was justified (earlier figure from late 2023) | 80% | 45% |
+
+- 51% of Palestinians now see a diplomatic way out, compared with 27% of Israeli Jews.
+- Support for a confederation of two states hit a record 45%.
+- Caveats: 65% think two states is no longer viable, 41% back one state without equal rights, and only 18% trust Israelis.
+- Gazans are consistently more open to compromise than West Bankers, who face settler violence and fear losing land.
+- Among Israeli Jews, support for two states is 24%, and 42% support annexing the West Bank without equal rights.
+
+### Interpretation
+
+The trends point toward pragmatism and demand for accountable, less corrupt government. A younger and less ideological electorate may be driving this, but these polls do not break results down by age, so that remains an open question. The poll's authors call the shift greater pragmatism without matching mutual trust [@shikaki2026brief; @munayyer2026polls].
+
+Sources: [@psr2026election; @psr2026poll97; @shikaki2026brief; @pulse2026press; @munayyer2026polls].
+
+## Comparing Palestinian and Jewish Israeli Opinion
+
+The best source for a direct comparison is the **Palestinian-Israeli Pulse**, a joint survey run since 2016 by the Palestinian Center for Policy and Survey Research (PSR, Ramallah, directed by Khalil Shikaki) and Tel Aviv University's International Program in Conflict Resolution and Mediation. It asks both publics the same questions. The latest round was fielded in September 2026 and released on November 24, 2026: 1,200 Palestinians interviewed face to face (790 in the West Bank and East Jerusalem, 410 in Gaza) and 900 Israelis (500 Jewish, including 200 settlers, and 200 Arab citizens). Before the Pulse, PSR ran joint polls with Hebrew University's Truman Institute from about 2000.
+
+### At a Glance (September 2026)
+
+| Question | Palestinians | Jewish Israelis | Arab Israelis |
+|---|---|---|---|
+| Support a two-state solution | 49% (40% in 2024) | 24% (21% in 2024; 53% in 2016) | 84% |
+| Two states still viable | 33% | about 20% | 55% |
+| Support the full peace package (borders, Jerusalem, refugees, security) | 44% (34% in 2024) | 23% (25% in 2024) | 77% |
+| See a diplomatic way to end the conflict | 51% | 27% | 75% |
+| Believe the conflict can be won militarily | 47% say armed struggle works (61% in 2024) | 59% see a military path (63% in 2024) | 29% |
+| Trust the other side | 18% (6% in 2024) | 9% | 40% trust Jews (64% in 2024) |
+| Rating of the other side's humanity (0–100) | 13 | 18 | 49 for Jews, 72 for Palestinians |
+| Expect a two-state deal to bring more violence | 27% | 50% |  |
+
+### Two States and the Alternatives
+
+- **Diverging trends:** Since 2024, Palestinian support for two states has risen while Jewish Israeli support has stayed low. Jewish Israeli support has fallen by more than half since 2016, and only 8% of settlers back it.
+- **Alternatives:** 45% of Palestinians support a two-state confederation, a record, but only 15% of Jewish Israelis do. About 42% of Jewish Israelis favour annexing the West Bank without equal rights, 18 points more than support two states. 41% of Palestinians would accept a single state without equal rights for Jews, and 38% back one democratic state with equal rights; only 13% of Jewish Israelis back the latter.
+- **Doubts about feasibility:** Large majorities on both sides (65% of Palestinians and 63% of Jewish Israelis) think two states are no longer achievable, even among those who would like them.
+- **Other Israeli polling:** An Israel Democracy Institute survey in October 2026 found that only about a quarter of Jewish Israelis support even exploring negotiations with the Palestinians, compared with 58% of Arab Israelis [@smith2026idi].
+
+### Faith in Military Force
+
+- **Palestinians are turning away from armed struggle:** Belief that armed struggle can resolve the conflict fell from 61% in 2024 to 47%. 60% now say neither Israel nor Hamas can win militarily, and the share calling the October 7 attack justified fell from 80% to 45%.
+- **Jewish Israelis remain more confident in force:** 59% see a military path to defeating the Palestinians, and 81% say October 7 justifies Israel's conduct in Gaza. Only 11% think Israel committed war crimes there. About 43% support Israeli settlements in Gaza.
+- **Both expect escalation:** 70% of Israelis and 62% of Palestinians expect a severe escalation in the West Bank.
+
+### Openness to Cooperation and Compromise
+
+- **Incentives move Israeli opinion more:** Every incentive tested raised Jewish Israeli support for a deal. A mutual commitment to end incitement, including in school textbooks, lifted support from 23% to 63%, and recognising Israel's Jewish national character lifted it to 50%. For Palestinians, guaranteed access to jobs in Israel raised support from 44% to 52%.
+- **Confidence-building steps:** 52% of Jewish Israelis would support prosecuting violent settlers if Palestinians disavowed attacks on civilians (up from 40% in 2024). 52% of Palestinians back both new governments recommitting to two states. Only 22% of Jewish Israelis support mutually acknowledging civilian suffering.
+- **Trump's Gaza plan:** 49% of Palestinians support it (63% in Gaza), as do 41% of Jewish Israelis and 64% of Arab Israelis [@pulse2026report; @whitehouse2025gazaplan].
+- **Shared distrust:** Large majorities on both sides believe the other side's leadership has maximalist aims (72% of Jewish Israelis, 70% of Palestinians), and about two-thirds on each side see the conflict as zero-sum.
+
+### Militants and Hardliners Are Not the Whole Public
+
+Both societies are far more varied than their most militant actors.
+
+- **Palestinians:** Hamas's support has fallen to about 24% in PSR's 2026 polling. Support for Trump's plan is 65% among Fatah supporters but 35% among Hamas supporters. Gazans, who have lived under Hamas rule and borne the war, are consistently more willing to compromise than West Bankers: 55% back the full peace package and 53% support disarming Hamas, compared with 37% and 23% in the West Bank. A majority of Palestinians (52%) now call October 7 unjustified, though only 21% acknowledge that Hamas committed war crimes that day.
+- **Jewish Israelis:** Support for the peace package is 73% on the left, 10% on the right and 6% among settlers. 37% of Jewish Israelis consider settler attacks justifiable, which also means most don't, and more than half would back prosecuting violent settlers in a mutual deal.
+- **Arab citizens of Israel:** They stand apart from both, with 84% support for two states and the highest belief in diplomacy, though their trust in Jewish Israelis has dropped sharply since 2024.
+
+*Note: The Pulse surveyed Jewish Israelis through an online panel and Palestinians face to face, and the survey took place before the October 2026 Israeli election. Results from a single survey round should be read alongside other polls.*
+
+Sources: [@pulse2026report; @pulse2026press; @smith2026idi].
