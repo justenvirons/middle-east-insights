@@ -1,0 +1,689 @@
+---
+title: "The Two-State Solution: Setbacks and Prospects"
+subtitle: "Key events, public opinion, geography and the outlook for Israelis and Palestinians"
+date: 2026-12-08
+date-format: long
+abstract: |
+  A balanced overview of key events that hindered progress toward two states, the outlook for the future, and what each side might need to do. Responsibility is widely debated; this summarizes the main points raised by different historians and analysts.
+format:
+  html:
+    toc: true
+    toc-depth: 3
+    number-sections: false
+    embed-resources: true
+    link-external-newwindow: true
+  pdf:
+    toc: true
+    documentclass: article
+    geometry: margin=1in
+bibliography: references.bib
+link-citations: true
+reference-location: document
+---
+
+## Key Events That Set Back a Two-State Solution
+
+- **1947 – UN Partition Plan:** The UN proposed separate Jewish and Arab states. Jewish leaders accepted; Arab and Palestinian leaders rejected it, followed by war in 1948, Israel's founding, and the displacement of roughly 700,000 Palestinians (the Nakba) [@unga1947res181; @morris2004birth].
+- **1967 – Six-Day War:** Israel captured the West Bank, Gaza, and East Jerusalem, starting the occupation. The Arab League's "Three No's" at Khartoum (no peace, no recognition, no negotiation) hardened positions [@arableague1967khartoum].
+- **Settlement expansion (1967–present):** Israeli settlements in the West Bank and East Jerusalem have grown to over 700,000 residents, which critics say makes a contiguous Palestinian state increasingly hard to create.
+- **1993–1995 – Oslo Accords:** Mutual recognition between Israel and the PLO and the creation of the Palestinian Authority. Final-status issues (borders, Jerusalem, refugees, security) were postponed and never resolved [@osloII1995].
+- **1995 – Assassination of Yitzhak Rabin:** An Israeli extremist opposed to Oslo killed the prime minister, a major blow to the peace camp.
+- **1990s suicide bombings:** Hamas and Islamic Jihad attacks undermined Israeli public support for the process.
+- **2000 – Camp David Summit:** Ehud Barak and Yasser Arafat failed to reach a deal. Many Israeli and US officials blamed Arafat for not making a counteroffer; Palestinian negotiators argued the offer lacked a viable, contiguous state.
+- **2000–2005 – Second Intifada:** Widespread violence killed about 1,000 Israelis and over 3,000 Palestinians, deeply eroding trust on both sides.
+- **2001 – Taba talks and Clinton Parameters:** The sides came close on some issues, but talks ended as Israeli elections approached.
+- **2005 – Gaza disengagement:** Israel withdrew settlers and troops from Gaza unilaterally, without a negotiated arrangement.
+- **2006–2007 – Hamas takeover of Gaza:** Hamas won elections and then seized Gaza by force, splitting Palestinian governance between Hamas (Gaza) and Fatah/PA (West Bank). Israel and Egypt imposed a blockade.
+- **2008 – Olmert offer:** Ehud Olmert offered Mahmoud Abbas a far-reaching proposal; Abbas did not accept it, and Olmert left office amid scandal.
+- **2014 – Kerry initiative collapse:** US-led talks broke down over settlements, prisoner releases, and Palestinian unity moves.
+- **Repeated Gaza wars (2008–2021):** Rocket fire and Israeli military operations caused heavy casualties and hardened public opinion.
+- **October 7, 2023 and the Gaza war:** Hamas's attack killed about 1,200 people in Israel and took around 250 hostages. Israel's subsequent military campaign caused tens of thousands of Palestinian deaths and massive destruction in Gaza, pushing trust to historic lows.
+
+## Prospects for the Future
+
+- **Public support is low:** Polls show only minorities of Israelis and Palestinians currently believe a two-state solution is achievable.
+- **Political obstacles:** Israel's recent governments have included parties opposed to Palestinian statehood; Palestinian leadership remains divided, aging, and seen by many Palestinians as ineffective or corrupt.
+- **International momentum:** A growing number of countries have formally recognized a Palestinian state, and Arab states such as Saudi Arabia have linked normalization with Israel to a credible path to statehood.
+- **Post-war reconstruction:** How Gaza is governed and rebuilt will heavily shape whether a two-state framework revives.
+- **Alternatives being debated:** Some propose confederation models, a single state with equal rights, or continued status quo, though each faces serious objections.
+
+## Arab–Israeli Peace Agreements and the Saudi Question
+
+Several Arab states have made peace with Israel; Saudi Arabia has not, and ties any deal to a Palestinian state.
+
+- **Egypt (1979):** Camp David Accords and peace treaty; Israel returned the Sinai Peninsula.
+- **Jordan (1994):** Peace treaty settling borders and water issues.
+- **Abraham Accords (2020):** Normalization with the UAE, Bahrain, Morocco, and Sudan, brokered by the US. These deals largely set aside the Palestinian question.
+- **Saudi Arabia (no agreement yet):** Riyadh says it will not establish relations with Israel without an independent Palestinian state on the 1967 borders with East Jerusalem as its capital [@memo2026saudi]. The US has offered incentives, including a US–Saudi nuclear cooperation deal [@willemyns2026saudi]. A Saudi source suggested normalization could follow if Israel forms a government that accepts the two-state principle.
+- **Recent regional statement (2026):** Saudi Arabia, Egypt, Turkey, and Pakistan signed a joint statement calling the Israeli occupation "the fundamental source of instability in the region and beyond." This is a political declaration, not a treaty, and some analysts say it does not rule out future Saudi normalization [@greyman2026saudi].
+
+Sources: [@memo2026saudi; @greyman2026saudi; @willemyns2026saudi].
+
+## What Israel May Need to Do
+
+- Freeze or limit settlement expansion and curb settler violence.
+- Publicly commit to the goal of a Palestinian state with defined borders.
+- Ease restrictions on movement and economic activity in the West Bank and support Gaza's reconstruction.
+- Strengthen, rather than weaken, a reformed Palestinian Authority as a negotiating partner.
+- Address security needs through arrangements that do not require indefinite occupation.
+
+## What Palestinian Leadership and Palestinians May Need to Do
+
+- Reject and actively confront armed violence and terrorism, including disarming Hamas and other militant groups.
+- Unify governance between Gaza and the West Bank under a single accountable authority.
+- Reform the Palestinian Authority: hold elections, fight corruption, and renew leadership.
+- End incitement in education and media and recognize Israel's right to exist securely.
+- Be willing to make compromises on difficult issues, such as the right of return.
+
+## Shared and International Steps
+
+- Rebuild trust through confidence-building measures and people-to-people programs.
+- Engage the US, Arab states, and Europe as guarantors and funders.
+- Tie regional normalization to concrete, verifiable progress toward statehood.
+- Address the core issues directly: borders, Jerusalem, refugees, and security.
+
+*Note: Figures are approximate, and interpretations of these events vary considerably among historians and the parties themselves.*
+
+## Arab Citizens of Israel
+
+About one in five Israelis is Arab; most share Palestinian roots and have full voting rights, but face real limits on equality.
+
+### Population (approximate)
+
+| Area | Palestinian / Arab population | Notes |
+|---|---|---|
+| Gaza | ~2.1 million | Nearly all Muslim |
+| West Bank (excl. East Jerusalem) | ~3.3 million | ~98% Muslim |
+| East Jerusalem | ~400,000 | Mostly residents, not citizens |
+| Israel (Arab citizens and residents) | 2.157 million (21.1%, April 2026) [@cbs2026druze] | Muslim, Christian, Druze |
+
+- Growth: from 160,000 (13.6%) in 1949 to about 2.07 million (20.9%) by end of 2023, mostly through births.
+- Identity: when asked for one main identity, only about 10–15% pick "Palestinian"; Arab identity, Israeli citizenship and religion rank higher. Many hold layered identities.
+- Opinion: about 46% of Arab citizens back two states on the 1967 lines.
+
+### Communities Within the Arab Population
+
+Israel's roughly 2.1 million Arabs (about 21.5% of the population in 2025) are not one community. Religion, region, way of life and relationship to the state all vary.
+
+| Community | Approx. size | Key features |
+|---|---|---|
+| Sunni Muslims (non-Bedouin) | About 1.5 million | The large majority; concentrated in the Galilee, the "Triangle" and mixed cities; exempt from the draft |
+| Bedouin (Muslim) | About 300,000 in the Negev, plus a smaller group in the Galilee | Formerly nomadic herding tribes; many moved into government-planned towns such as Rahat from the 1960s, while about a third of Negev Bedouin live in unrecognised villages; among the poorest communities; exempt from the draft but some volunteer, especially as trackers |
+| Arab Christians | About 145,000 (6.8% of Arabs) | Mainly Greek Catholic (Melkite), Greek Orthodox, Latin Catholic and Maronite; mostly in the north, with the largest communities in Nazareth and Haifa; highest education levels of any group in Israel; small but growing military enlistment |
+| Druze | About 154,000 | Follow their own faith, which branched off from Islam in the 11th century; mostly in Carmel and Galilee villages; men have been drafted since 1956, and many reject the "Arab" label |
+| Circassians | About 5,000 | Non-Arab Sunni Muslims from the Caucasus, in two Galilee villages (Kfar Kama and Rehaniya); men are drafted; usually counted separately from Arabs |
+
+- **By region:** Roughly half of Arab citizens live in the **Galilee** (Nazareth, Sakhnin, Shefa-Amr); others live in the **Triangle** along the Green Line (Umm al-Fahm, Taibe, Tira, Kafr Qasim), the **Negev**, and the **mixed cities** of Haifa, Jaffa, Acre, Lod and Ramle.
+- **Aramean identity:** Since 2014 some Christians, mainly Maronites, can register their nationality as "Aramean" rather than Arab. Supporters see it as recognising a distinct heritage; critics see it as an attempt to divide Arab citizens.
+- **Druze and the state:** Druze soldiers serve widely, including as senior officers, and many Druze vote for Zionist parties. Many felt betrayed by the 2018 Nation-State Law and held one of the largest protests against it, arguing it ignored their "blood covenant" with the state. Their towns also share many of the land and planning problems of Arab towns.
+- **Education gaps between groups:** In recent government figures, about 71% of Christian high school students achieved university-entry matriculation, similar to Jewish students, compared with about 64% of Druze and 45% of Muslim students [@jns2019christians].
+- **Not citizens, but often counted:** About 400,000 Palestinians in East Jerusalem are mostly permanent residents, and most of the roughly 25,000 Druze in the Golan Heights hold residency rather than citizenship. Government totals for the "Arab population" include East Jerusalem residents, so figures for Arab citizens alone are lower.
+- **Identity labels:** People variously call themselves Arab Israelis, Palestinian citizens of Israel, Arabs of 1948, or simply Israeli, Druze, Bedouin or Christian. Younger and more politically active people more often use "Palestinian."
+
+Sources: [@cbs2026druze; @jns2025christians; @jns2019christians; @mccarthy2025bedouin; @jvl2026population].
+
+### History and Integration
+
+- 1948–1966: citizens, but under military rule and land confiscation.
+- Gradual entry into universities, professions, courts and parliament; large share of Israel's medical workforce.
+- Flashpoints: Land Day (1976), October 2000 protests (13 Arab citizens killed by police), 2018 Nation-State Law [@knesset2018nationstate].
+- Muslims are exempt from military service; most favor optional civilian service.
+- Ongoing gaps: poverty, housing shortages, a severe crime wave.
+- Case for a model of integration: record voting and representation, professional success, a party in government. Counterpoint: many reject "assimilation" and seek equality while keeping a distinct identity.
+
+### Arab-Led Parties
+
+- **Ra'am (8 seats in 2026):** socially conservative Islamist party from the Islamic Movement's southern branch; focuses on crime, budgets, housing and Bedouin villages; willing to join coalitions. First Arab party in a governing coalition (Bennett–Lapid, June 2021 to mid-2022).
+- **Joint List (11 seats):** Hadash (socialist, Arab-Jewish, two states), Ta'al (Arab nationalist, Ahmad Tibi), Balad (Palestinian nationalist, "state for all its citizens").
+- None is openly tied to Hamas; both camps condemn attacks on civilians but decline to formally label Hamas a terrorist group.
+- 2026 election: record ~80% Arab turnout, 19 seats combined. Netanyahu's bloc ~53 seats, Jewish-led opposition ~48, so Arab parties hold the balance [@aljazeera2026election].
+
+### Why Jewish-Led Parties Keep Their Distance
+
+- Arab parties are non-Zionist and back a Palestinian state.
+- Refusal to label Hamas a terrorist group; Balad's anti-Zionist platform.
+- Right-wing parties reject Arab partners outright; centre-right leaders such as Bennett and Lieberman pledge "Zionist-only" governments; the centre-left is more open.
+- Critics call the boycott a sign that Arab citizens are treated as second-class.
+
+### The Bennett–Lapid Coalition Collapse
+
+- Eight parties plus Ra'am held a bare 61 of 120 seats.
+- April 2022: a Yamina member defected over religious rules, erasing the majority.
+- June 2022: the coalition failed to renew the law applying Israeli law to West Bank settlers; the government dissolved itself. Netanyahu won the November 2022 election.
+
+### Citizenship, Religion and the Liberal-State Comparison
+
+- **Law of Return:** any Jew, convert, person with a Jewish grandparent, or their spouse can become a citizen, with no need for ancestral ties to the land. No equivalent for Arabs; 1948 refugees have no right of return.
+- **Family unification:** since 2003 (permanent since 2022), spouses from the West Bank, Gaza and some enemy states are largely barred from citizenship.
+- **Marriage:** no civil marriage. Religious courts control marriage and divorce, so there are no interfaith or same-sex weddings inside Israel; Orthodox rules apply to Jews; a Jewish divorce requires the husband's consent (agunot). Marriages performed abroad are recognized.
+- **Other religion-state issues:** ultra-Orthodox draft exemptions, limited Shabbat public transport, rabbinate control of conversion.
+- **Voting in practice:** equal legal rights, but repeated attempts to ban Arab parties, 2019 hidden cameras at Arab polling stations, distant polling for unrecognized Bedouin villages, and post-election fraud claims.
+- **Against Locke, Hume and Jefferson:** free elections, courts and press fit the liberal model; no written constitution, a Jewish state identity, religious control of marriage and the occupation depart from it. V-Dem downgraded Israel to "electoral democracy" in 2024 [@vdem2024israel]; Freedom House rates it Free (73/100) [@freedomhouse2026israel].
+
+### Critiques of Second-Class Treatment
+
+Arab citizens have equal voting and legal rights on paper. The critiques below, raised by Arab citizens, Israeli rights groups such as Adalah, ACRI and Sikkuy-Aufoq, and some Jewish Israeli scholars, focus on how laws, budgets and institutions work in practice. A state inquiry, the Or Commission (2003), set up after police killed 13 Arab citizens in October 2000, itself found long-standing government neglect and discrimination toward Arab citizens [@orcommission2003].
+
+- **Legal definition of the state:** The 2018 Nation-State Law says national self-determination in Israel belongs only to the Jewish people, downgraded Arabic from an official language to a "special status", and calls Jewish settlement a national value [@knesset2018nationstate]. Supporters say it is symbolic and that equal rights are protected in other laws; the Supreme Court upheld it in 2021.
+- **Citizenship without shared nationality:** The population registry records a "nationality" such as Jewish or Arab rather than "Israeli". The Supreme Court rejected a request to register an Israeli nationality in 2013. The flag, anthem and national holidays are built around Jewish identity, and Independence Day coincides with what Palestinians mark as the Nakba.
+- **Land and housing:** Roughly 93% of land is owned by the state or the Jewish National Fund, whose land was historically reserved for Jews. A 2011 law lets admissions committees in hundreds of small towns screen newcomers for "social suitability", which critics say keeps Arabs out. Apart from Bedouin towns, almost no new Arab towns have been built since 1948, while Arab towns often lack approved master plans. That leaves many families building without permits and facing fines or demolition, stepped up under the 2017 Kaminitz Law.
+- **Negev Bedouin and unrecognised villages:** Dozens of villages, home to tens of thousands of Bedouin citizens, are not legally recognised, so they lack paved roads, mains water, electricity and full services. The state says the homes are built illegally on state land and offers relocation to recognised towns. Adalah, citing government figures, says more than 14,000 structures have been demolished since 2023, and several villages have been razed entirely [@adalah2026naqab; @mccarthy2025bedouin; @sharon2024bedouin].
+- **Budgets and services:** Arab towns cluster at the bottom of the government's socioeconomic rankings and have historically received less per resident for schools, infrastructure and policing. Arab children mostly attend a separate Arabic-language school system. Five-year investment plans (2015 and 2021) narrowed some gaps, but critics say parts were cut or frozen after 2023.
+- **Policing and crime:** Arab communities face a far higher murder rate. 2025 was the deadliest year on record, with 252 Arab citizens killed, and 2026 is running higher. Murder clearance rates in Arab communities are roughly 10–15%, compared with over 70% for Jewish victims [@summers2026homicides]. Critics call this state neglect; the government and others also point to organised crime, clan feuds and witnesses' reluctance to cooperate [@sherman2026crime].
+- **Benefits tied to military service:** Since most Arab citizens are exempt from the draft, they miss veterans' grants, some housing and tuition benefits, and army networks that feed into jobs, especially in tech and security. Civic national service (Sherut Leumi) offers many of the same benefits, but only a minority take it up.
+- **Jobs and representation:** Arab citizens are underrepresented in the senior civil service, the security sector and high-tech, even as they are heavily represented in medicine and pharmacy.
+- **Speech and political participation:** The 2011 "Nakba Law" lets the state cut funding to bodies that mark Independence Day as a day of mourning. A 2016 law allows the Knesset to expel a member for backing armed struggle or racism. Arab parties and candidates are repeatedly challenged at the Central Elections Committee, though the Supreme Court has usually reinstated them. After October 7, 2023, many Arab citizens were arrested, suspended from universities or fired over social media posts, which rights groups say chilled ordinary speech.
+- **Broader labels:** Sociologist Sammy Smooha has called Israel an "ethnic democracy", democratic but with a dominant Jewish majority [@smooha1997ethnic]. Human Rights Watch (2021), Amnesty International (2022) and the Israeli group B'Tselem went further [@hrw2021threshold; @amnesty2022apartheid; @btselem2021apartheid] and used the term apartheid, mostly about the occupied territories; Israel and many of its supporters strongly reject that label.
+
+**Counterpoints and other views**
+
+- Arab citizens vote, sit in the Knesset, serve as judges including on the Supreme Court, and an Arab party joined the governing coalition in 2021.
+- Many gaps stem in part from socioeconomic factors, and government investment plans have raised Arab higher-education and employment rates.
+- Surveys often find that most Arab citizens feel some sense of belonging in Israel and prefer to stay, even while reporting discrimination.
+- Supporters of the current system argue that a Jewish character is the purpose of the state, as other nation-states have a majority identity, and that security concerns justify some measures.
+
+Sources: [@summers2026homicides; @sherman2026crime; @adalah2026naqab; @sharon2024bedouin].
+
+## Arab-Led Parties: Leaders, Platforms and Acceptance
+
+| Party | Leader | Seats (2026) | Platform | Coalition stance |
+|---|---|---|---|---|
+| Ra'am (United Arab List) | Mansour Abbas | 8 | Socially conservative Islamist; crime, budgets, housing, Bedouin villages; accepts Israel's Jewish character as a fact | Wants to join a coalition |
+| Hadash (Joint List) | Yousef Jabareen (Joint List chair) | Joint List: 11 | Socialist, Arab-Jewish, two states, equality | Outside support with conditions |
+| Ta'al (Joint List) | Ahmad Tibi | (in Joint List) | Arab nationalist | Outside support with conditions |
+| Balad (Joint List) | Sami Abu Shehadeh | (in Joint List) | Palestinian nationalist; "state for all its citizens" | Opposes backing any Zionist-led coalition |
+
+- Both Arab parties recommended Gadi Eisenkot, who received the mandate to form a government on November 8, 2026.
+
+### Acceptance by Jewish Israelis
+
+- Likud and the far right reject Arab partners; Likud alleged the Arab parties "stole" the election.
+- Centre-right leaders (Bennett, Lieberman) have pledged "Zionist-only" governments; the centre-left is more open.
+- University of Haifa poll (2026): among anti-Netanyahu-bloc voters, 28% back an Arab party in government even if not needed, and another 28% only if there is no alternative [@etiel2026haifa].
+- Nearly 50,000 Israelis joined a post-election campaign for a government backed by Arab parties.
+- Among Arab citizens, roughly 59–77% support an Arab party joining the coalition, depending on the poll.
+
+## Jewish-Arab Civil Society
+
+- **The Abraham Initiatives** and **Sikkuy-Aufoq**: advocacy for a shared and equal society.
+- **Standing Together**: grassroots Jewish-Arab movement.
+- **Neve Shalom–Wahat al-Salam**: a mixed Jewish-Arab village.
+- **Givat Haviva**: Center for Shared Society.
+- **Hand in Hand**: network of bilingual Jewish-Arab schools.
+- **Academic centers**: University of Haifa's Jewish-Arab Center and Tel Aviv University's Konrad Adenauer Program.
+- Most seek equal citizenship and partnership rather than separate self-rule. No single figure measures how many Israelis share these views; strong Jewish support for full partnership appears to be a minority, while most Arab citizens support it.
+
+Sources: [@spraragen2026explainer; @etiel2026haifa; @spraragen2026partnership; @aljazeera2026election].
+
+## Violence, Rhetoric and Accountability
+
+Key facts are heavily disputed; both sides contest the other's figures and intent.
+
+### Leaders' Rhetoric Cited as Genocidal
+
+- **Itamar Ben-Gvir (August 2026):** "I think targeted assassinations should be carried out in Gaza, taking down 30 to 40 every night. Not just those who pose an immediate threat... There are people there who are not worthy of life. They shouldn't live. They're not even people" [@toi2026bengvir]. No walk-back found; condemned by the UN and the American Jewish Committee. Supporters say he meant Hamas operatives.
+- **Benjamin Netanyahu:** repeatedly invoked "remember what Amalek did to you"; his defenders say he meant Hamas.
+- **Yoav Gallant (October 2023):** called opponents "human animals" while announcing a total siege; later said he meant Hamas.
+- **Bezalel Smotrich:** "Rafah, Deir al-Balah, Nuseirat – total annihilation," quoting the biblical command to blot out Amalek.
+- These statements feature in South Africa's genocide case at the International Court of Justice [@icj2023southafrica; @wiki2026intent]. Israel rejects the genocide charge.
+
+### War Crimes Proceedings
+
+- **ICC, November 2024:** arrest warrants for Netanyahu and Gallant (including starvation as a method of warfare and crimes against humanity). Accusations, not convictions; Israel rejects ICC jurisdiction [@icc2024warrants].
+- **ICC, Hamas:** warrants sought for Sinwar, Haniyeh and Deif (murder, hostage-taking, rape, torture). Only Deif's was issued; all three are dead.
+
+### Counting the Dead
+
+- Gaza's Hamas-run Health Ministry counts total deaths (over 74,000 by November 2026) without separating civilians from fighters; the UN considers it broadly reliable, Israel disputes it.
+- Israel publishes no civilian count; officials cite a roughly 1:1 civilian-to-combatant ratio.
+- A 2025 leak of an Israeli intelligence database suggested about 83% of those killed to that point were civilians; Israel disputed this.
+- Targeting: Israel names senior commanders killed but not most others. Reports describe AI systems such as "Lavender" flagging suspects; Israel says humans verify every strike. Detailed rules are not public, and independent journalists are largely barred from Gaza.
+
+### Journalists
+
+- CPJ: at least 247 journalists and media workers killed regionwide since October 2023, the deadliest conflict for the press in a century; evidence that at least 32 were deliberately targeted [@cpj2026casualties].
+- Anas al-Sharif (Al Jazeera) was killed in August 2025; Israel cited documents alleging he led a Hamas rocket cell. Press freedom groups and UN experts called the evidence old and unverified; Al Jazeera denied it.
+- An audit found three CPJ-listed cases with reported militant ties.
+
+### West Bank
+
+- The UN counts more than 1,000 Palestinians killed since October 2023, mostly by soldiers, some by settlers (approximate).
+- Israeli groups B'Tselem and Yesh Din document abuses; settler attacks have risen. Israel says raids target armed groups; few soldiers or settlers are charged.
+
+### The Ceasefire (October 2025 to Present)
+
+- At least 1,600 Palestinians and 5 Israeli soldiers killed since the ceasefire, per respective tallies.
+- Gaza's media office claims 6,405 Israeli violations in 410 days; Israel says Hamas violates the deal, chiefly by refusing to disarm and attacking troops. No published count of Hamas attacks was found.
+- Israel's steps: agreed to the ceasefire; scaled back airstrikes in August 2026; on November 29, 2026 approved a pilot entry of the International Stabilization Force to disarm Hamas [@elmoctar2026isf]. But strikes continue and a ground offensive began in central Gaza on November 18.
+- Hamas's steps: says it is committed to a disarmament deal reached with mediators (not yet accepted by Israel) and offered in July to hand over civil administration; it has not yet disarmed and still controls the population.
+
+Sources: [@cpj2026casualties; @toi2026bengvir; @elmoctar2026isf; @reuters2026strikes; @wiki2026intent].
+
+## Immigration and Citizenship for Non-Jews
+
+Israel offers Jews a fast track to citizenship but has no general immigration route for non-Jews. Critics argue this conflicts with classical liberal ideals of open movement and equal treatment.
+
+### How the System Works (approximate)
+
+- **Law of Return (1950):** Jews, converts, people with a Jewish grandparent, and their spouses can become citizens almost immediately. They need no family history in the land.
+- **Other foreigners:** they have no general path to settle. Routes are narrow, such as marriage or work visas, and naturalisation is rare and slow.
+- **Palestinians from the West Bank and Gaza:** the 2003 Citizenship and Entry Law, made permanent in 2022, largely bars residency or citizenship, even through marriage to an Israeli citizen. It also covers spouses from countries such as Iran, Syria and Lebanon.
+- **Palestinian refugees of 1948 and their descendants:** they have no right of return.
+- **East Jerusalem Palestinians:** most hold permanent residency, not citizenship. Applicants need basic Hebrew, proof of long residence and security checks, and for much of the 2010s most applications were not approved. Christians and Muslims face the same process.
+
+### The Classical Liberal Critique
+
+- Classical liberals from Adam Smith to modern libertarians stress free movement of people, and some argue for open borders.
+- Liberalism also calls for laws that treat individuals equally, whatever their religion or ethnicity. Critics say an immigration system built on Jewish descent breaks that principle.
+- The marriage restrictions draw special criticism, because they fall mainly on Arab citizens' families.
+
+### Counterarguments
+
+- Few liberal democracies have open borders. Most limit immigration, and classical liberals themselves disagree on open borders.
+- Countries such as Germany, Ireland, Greece and Armenia also give their diasporas preferential immigration rights.
+- Supporters see Israel as a refuge for Jews after the Holocaust, and say a Jewish majority is central to its purpose as a Jewish and democratic state.
+- Israel defends the 2003 law as a security measure taken during the Second Intifada.
+- Non-Jewish citizens, about one in five Israelis, have equal voting rights in law.
+
+## Palestinian Public Opinion: 2026 Polling Trends
+
+Recent polls show Palestinians turning toward diplomacy, electoral renewal and new political lists, and away from Hamas and the current Palestinian Authority leadership. Trust in Israel remains very low.
+
+### Governance and Elections
+
+- **Abbas:** 79% want President Mahmoud Abbas to resign [@psr2026poll97].
+- **Hamas:** support fell to 24%, down from 35% in the previous poll [@psr2026poll97].
+- **Elections:** Palestinian legislative elections were announced before the August poll, the first since 2006.
+- **New lists:** in October 2026, direct loyalty to the historical factions shrank, and support for independent lists and professional economic platforms surged [@psr2026election].
+
+### Diplomacy and Statehood (Joint Pulse Poll, September 2026)
+
+| Measure | 2024 | 2026 |
+|---|---|---|
+| Palestinian support for two states | 40% | 49% |
+| Support for the full peace package | 34% | 44% |
+| Faith in armed struggle | 61% | 47% |
+| Say October 7 was justified (earlier figure from late 2023) | 80% | 45% |
+
+- 51% of Palestinians now see a diplomatic way out, compared with 27% of Israeli Jews.
+- Support for a confederation of two states hit a record 45%.
+- Caveats: 65% think two states is no longer viable, 41% back one state without equal rights, and only 18% trust Israelis.
+- Gazans are consistently more open to compromise than West Bankers, who face settler violence and fear losing land.
+- Among Israeli Jews, support for two states is 24%, and 42% support annexing the West Bank without equal rights.
+
+### Interpretation
+
+The trends point toward pragmatism and demand for accountable, less corrupt government. A younger and less ideological electorate may be driving this, but these polls do not break results down by age, so that remains an open question. The poll's authors call the shift greater pragmatism without matching mutual trust [@shikaki2026brief; @munayyer2026polls].
+
+Sources: [@psr2026election; @psr2026poll97; @shikaki2026brief; @pulse2026press; @munayyer2026polls].
+
+## Comparing Palestinian and Jewish Israeli Opinion
+
+The best source for a direct comparison is the **Palestinian-Israeli Pulse**, a joint survey run since 2016 by the Palestinian Center for Policy and Survey Research (PSR, Ramallah, directed by Khalil Shikaki) and Tel Aviv University's International Program in Conflict Resolution and Mediation. It asks both publics the same questions. The latest round was fielded in September 2026 and released on November 24, 2026: 1,200 Palestinians interviewed face to face (790 in the West Bank and East Jerusalem, 410 in Gaza) and 900 Israelis (500 Jewish, including 200 settlers, and 200 Arab citizens). Before the Pulse, PSR ran joint polls with Hebrew University's Truman Institute from about 2000.
+
+### At a Glance (September 2026)
+
+| Question | Palestinians | Jewish Israelis | Arab Israelis |
+|---|---|---|---|
+| Support a two-state solution | 49% (40% in 2024) | 24% (21% in 2024; 53% in 2016) | 84% |
+| Two states still viable | 33% | about 20% | 55% |
+| Support the full peace package (borders, Jerusalem, refugees, security) | 44% (34% in 2024) | 23% (25% in 2024) | 77% |
+| See a diplomatic way to end the conflict | 51% | 27% | 75% |
+| Believe the conflict can be won militarily | 47% say armed struggle works (61% in 2024) | 59% see a military path (63% in 2024) | 29% |
+| Trust the other side | 18% (6% in 2024) | 9% | 40% trust Jews (64% in 2024) |
+| Rating of the other side's humanity (0–100) | 13 | 18 | 49 for Jews, 72 for Palestinians |
+| Expect a two-state deal to bring more violence | 27% | 50% |  |
+
+### Two States and the Alternatives
+
+- **Diverging trends:** Since 2024, Palestinian support for two states has risen while Jewish Israeli support has stayed low. Jewish Israeli support has fallen by more than half since 2016, and only 8% of settlers back it.
+- **Alternatives:** 45% of Palestinians support a two-state confederation, a record, but only 15% of Jewish Israelis do. About 42% of Jewish Israelis favour annexing the West Bank without equal rights, 18 points more than support two states. 41% of Palestinians would accept a single state without equal rights for Jews, and 38% back one democratic state with equal rights; only 13% of Jewish Israelis back the latter.
+- **Doubts about feasibility:** Large majorities on both sides (65% of Palestinians and 63% of Jewish Israelis) think two states are no longer achievable, even among those who would like them.
+- **Other Israeli polling:** An Israel Democracy Institute survey in October 2026 found that only about a quarter of Jewish Israelis support even exploring negotiations with the Palestinians, compared with 58% of Arab Israelis [@smith2026idi].
+
+### Faith in Military Force
+
+- **Palestinians are turning away from armed struggle:** Belief that armed struggle can resolve the conflict fell from 61% in 2024 to 47%. 60% now say neither Israel nor Hamas can win militarily, and the share calling the October 7 attack justified fell from 80% to 45%.
+- **Jewish Israelis remain more confident in force:** 59% see a military path to defeating the Palestinians, and 81% say October 7 justifies Israel's conduct in Gaza. Only 11% think Israel committed war crimes there. About 43% support Israeli settlements in Gaza.
+- **Both expect escalation:** 70% of Israelis and 62% of Palestinians expect a severe escalation in the West Bank.
+
+### Openness to Cooperation and Compromise
+
+- **Incentives move Israeli opinion more:** Every incentive tested raised Jewish Israeli support for a deal. A mutual commitment to end incitement, including in school textbooks, lifted support from 23% to 63%, and recognising Israel's Jewish national character lifted it to 50%. For Palestinians, guaranteed access to jobs in Israel raised support from 44% to 52%.
+- **Confidence-building steps:** 52% of Jewish Israelis would support prosecuting violent settlers if Palestinians disavowed attacks on civilians (up from 40% in 2024). 52% of Palestinians back both new governments recommitting to two states. Only 22% of Jewish Israelis support mutually acknowledging civilian suffering.
+- **Trump's Gaza plan:** 49% of Palestinians support it (63% in Gaza), as do 41% of Jewish Israelis and 64% of Arab Israelis [@pulse2026report; @whitehouse2025gazaplan].
+- **Shared distrust:** Large majorities on both sides believe the other side's leadership has maximalist aims (72% of Jewish Israelis, 70% of Palestinians), and about two-thirds on each side see the conflict as zero-sum.
+
+### Militants and Hardliners Are Not the Whole Public
+
+Both societies are far more varied than their most militant actors.
+
+- **Palestinians:** Hamas's support has fallen to about 24% in PSR's 2026 polling. Support for Trump's plan is 65% among Fatah supporters but 35% among Hamas supporters. Gazans, who have lived under Hamas rule and borne the war, are consistently more willing to compromise than West Bankers: 55% back the full peace package and 53% support disarming Hamas, compared with 37% and 23% in the West Bank. A majority of Palestinians (52%) now call October 7 unjustified, though only 21% acknowledge that Hamas committed war crimes that day.
+- **Jewish Israelis:** Support for the peace package is 73% on the left, 10% on the right and 6% among settlers. 37% of Jewish Israelis consider settler attacks justifiable, which also means most don't, and more than half would back prosecuting violent settlers in a mutual deal.
+- **Arab citizens of Israel:** They stand apart from both, with 84% support for two states and the highest belief in diplomacy, though their trust in Jewish Israelis has dropped sharply since 2024.
+
+*Note: The Pulse surveyed Jewish Israelis through an online panel and Palestinians face to face, and the survey took place before the October 2026 Israeli election. Results from a single survey round should be read alongside other polls.*
+
+Sources: [@pulse2026report; @pulse2026press; @smith2026idi].
+
+## Geography of Israel and the Palestinian Territories
+
+The land between the Jordan River and the Mediterranean is small: roughly the size of New Jersey. Israel within its pre-1967 lines covers about 20,800 km². The West Bank (including East Jerusalem) is about 5,860 km², and the Gaza Strip about 365 km². Many of the most important lines and zones were drawn as temporary arrangements but have lasted for decades. Terminology itself is contested: Israel officially calls the West Bank "Judea and Samaria" and some Israelis describe it as "disputed" territory, while the UN, the ICJ and most governments call the West Bank, East Jerusalem and Gaza "occupied Palestinian territory."
+
+### Key Zones at a Glance
+
+| Area | Established | Who controls it | Approx. size |
+|---|---|---|---|
+| Green Line (1949 Armistice Line) | 1949 armistice agreements | Boundary between Israel and the territories it captured in 1967 | — |
+| West Bank Area A | Oslo II, September 1995 | Palestinian Authority: civil affairs and security | ~18% of West Bank |
+| West Bank Area B | Oslo II, September 1995 | PA civil affairs; Israeli security control | ~21–22% |
+| West Bank Area C | Oslo II, September 1995 | Israel: civil affairs and security | ~61% |
+| Hebron H1 / H2 | Hebron Protocol, January 1997 | H1: PA (~80% of city); H2: Israel (~20%) | City of Hebron |
+| Separation barrier and seam zone | Construction began 2002 | Israel | Barrier ~700 km planned |
+| East Jerusalem | Captured 1967; Israeli law applied 1967; Jerusalem Law 1980 | Israel (annexation not recognised by most countries) | ~70 km² added to city |
+| E1 corridor | Planned since 1990s; final approval August 2025 | Israel (Area C) | ~12 km² |
+| Gaza "Yellow Line" zone | October 2025 ceasefire | Israeli military, expanding since | ~53% at start; roughly 60–70% by late 2026 |
+| Golan Heights | Captured 1967; Israeli law applied 1981 | Israel | ~1,200 km² |
+
+### The Green Line and the Separation Barrier
+
+- **The Green Line (1949):** The armistice lines drawn after the 1948 war between Israel and Jordan, Egypt, Syria and Lebanon. It was never an agreed international border, but it is the reference point for the "1967 lines" that most two-state proposals use, with land swaps.
+- **The 1947 UN Partition lines:** Proposed separate Jewish and Arab states and an international Jerusalem. They were never implemented, but are historically important.
+- **The separation barrier (from 2002):** Built during the Second Intifada. Israel calls it a security fence and credits it with sharply reducing suicide bombings. Most of its route runs inside the West Bank rather than on the Green Line, and in 2004 the ICJ found it unlawful [@icj2004wall]. In some places it is a concrete wall; mostly it is fencing with patrol roads.
+- **The seam zone (from 2003):** West Bank land caught between the barrier and the Green Line. Palestinians who live or farm there generally need Israeli permits to stay or reach their land.
+
+### The West Bank
+
+The West Bank was part of Mandate Palestine, captured by Jordan in 1948, annexed by Jordan in 1950, and captured by Israel in the 1967 Six-Day War. Jordan gave up its claim in 1988. It has about 3 million Palestinians and over 500,000 Israeli settlers (excluding East Jerusalem). Major Palestinian cities include Ramallah (the PA's seat of government), Nablus, Hebron, Jenin, Bethlehem, Tulkarm, Qalqilya and Jericho.
+
+**Areas A, B and C (Oslo II, 1995)**
+
+- The Oslo II interim agreement, signed September 28, 1995, split the West Bank into three zones [@osloII1995] as a temporary, roughly five-year arrangement pending a final peace deal. The final deal never came, so the zones remain.
+- **Area A (~18%):** The main Palestinian cities. The PA handles civil affairs and policing. Since Operation Defensive Shield in 2002, the Israeli army has also conducted raids here as it sees fit.
+- **Area B (~21–22%):** About 440 Palestinian villages and their surrounding land. The PA runs civil affairs (schools, health, local government) while Israel keeps security control.
+- **Area C (~61%):** Everything else, including all settlements, most farmland and open land, nearly all of the Jordan Valley, and the main roads. Israel controls planning and security, and Palestinians rarely receive building permits there. It is the only contiguous part of the West Bank: Areas A and B are broken into well over 100 separate islands surrounded by Area C.
+- In 1995 Area C was initially about 72–74%. The 1998 Wye River Memorandum called for further Israeli withdrawals that would have reduced it to about 61%; only part of that was carried out before the process stalled.
+
+**Hebron: H1 and H2 (1997)**
+
+- The 1997 Hebron Protocol divided the city. H1 (about 80%) is under the PA. H2 (about 20%) includes the Old City and the Cave of the Patriarchs/Ibrahimi Mosque, a site holy to both Jews and Muslims, and remains under Israeli control.
+- Several hundred Israeli settlers live in H2 among tens of thousands of Palestinians, protected by Israeli soldiers. Movement restrictions there, including closed streets, are among the strictest in the West Bank.
+
+**The Jordan Valley**
+
+- A long strip along the Jordan River and Dead Sea making up close to 30% of the West Bank, almost all in Area C and lightly populated.
+- Israel has long described it as its security border to the east, and several Israeli leaders have proposed annexing it. Palestinians see it as essential farmland and the future state's border with Jordan.
+
+**Settlement Blocs, E1 and Outposts**
+
+- **Major blocs:** Clusters of large settlements close to the Green Line, such as Gush Etzion, Ma'ale Adumim, Ariel, Modi'in Illit and Beitar Illit. Past peace proposals (Camp David, Olmert, the Clinton Parameters) generally assumed Israel would keep most of these in exchange for land swaps.
+- **Isolated settlements:** Smaller communities deep inside the West Bank, often near Palestinian villages. Most of the new settlements approved since 2023 fall into this category or along the Jordan Valley.
+- **E1:** A roughly 12 km² area between East Jerusalem and Ma'ale Adumim. Israel began planning it in the 1990s, but construction was frozen for years under US and European pressure. In August 2025 Israel gave final approval for about 3,400 housing units, and a tender was issued with bids due in March 2026. Critics say it would cut the northern West Bank off from the southern half and from Jerusalem [@npr2025e1; @caner2026e1]. Israel's government argues it strengthens security and connects Ma'ale Adumim to the capital. Bedouin communities living in the area, including the Jahalin, face displacement.
+- **Outposts:** Settlements built without Israeli government authorisation. There are well over 100, many of them small farms; recent governments have retroactively legalised a number of them.
+- **Firing zones and nature reserves:** Large parts of Area C are designated military training zones or nature reserves, which limits both Palestinian building and, in principle, settlement.
+
+### East Jerusalem
+
+- **History:** Jordan held East Jerusalem, including the Old City, from 1948 to 1967, while Israel held West Jerusalem. Israel captured the east in 1967 and applied Israeli law there, while expanding the city's boundaries to take in about 70 km² of surrounding West Bank land and 28 Palestinian villages.
+- **Jerusalem Law (1980):** Israel declared "complete and united" Jerusalem its capital. The UN Security Council rejected this in Resolution 478, and most countries don't recognise the annexation. The US recognised Jerusalem as Israel's capital in 2017 and moved its embassy in 2018.
+- **Residents:** Palestinians make up roughly 40% of Jerusalem's population. Most hold Israeli permanent residency rather than citizenship, which can be revoked if they move away. Palestinians claim East Jerusalem as their future capital.
+- **Israeli neighbourhoods beyond the Green Line:** Areas such as Ramot, Pisgat Ze'ev, Gilo, Har Homa and French Hill house over 200,000 Israelis. Israel considers them ordinary city neighbourhoods; most of the world considers them settlements.
+- **The Old City (about 1 km²):** Divided into Muslim, Christian, Jewish and Armenian quarters. It contains the Temple Mount/Haram al-Sharif (the al-Aqsa Mosque and Dome of the Rock), the Western Wall and the Church of the Holy Sepulchre. Under a long-standing "status quo," a Jordanian-funded Islamic trust (the Waqf) runs the Temple Mount compound, and Jewish prayer there has traditionally been restricted; changes to that arrangement are a frequent flashpoint.
+- **Contested neighbourhoods:** Sheikh Jarrah and Silwan, near the Old City, have seen long legal battles over Jewish groups' claims to property and the eviction of Palestinian families.
+- **Beyond the barrier:** Some Palestinian neighbourhoods inside the city limits, such as Kafr Aqab and the Shuafat refugee camp, ended up on the West Bank side of the barrier, leaving them with poor municipal services.
+
+### The Gaza Strip
+
+- **Basics:** About 41 km long and 6–12 km wide, bordering Israel and Egypt. Before the war it had about 2.1–2.2 million people, most of them descendants of 1948 refugees, making it one of the most densely populated places in the world.
+- **History:** Egypt administered Gaza from 1949 to 1967 without annexing it. Israel captured it in 1967 and built 21 settlements (mainly the Gush Katif bloc in the south), which it evacuated in the 2005 disengagement. Hamas won elections in 2006 and took over Gaza by force in 2007, after which Israel and Egypt imposed a blockade.
+- **Governorates:** North Gaza, Gaza City, Deir al-Balah, Khan Younis and Rafah, from north to south.
+- **Refugee camps:** Eight official camps, including Jabalia, Beach (Shati), Nuseirat, Bureij, Maghazi, Deir al-Balah, Khan Younis and Rafah. They are dense urban neighbourhoods rather than tent camps.
+- **Perimeter buffer zone:** Even before the war, Israel enforced a restricted strip of a few hundred metres along the fence inside Gaza. It was greatly widened during the war that began in October 2023.
+- **Philadelphi Corridor:** A roughly 14 km strip along the Egypt–Gaza border. Israel handed it over after 2005, re-took it in May 2024 citing smuggling tunnels, and it became a sticking point in ceasefire talks.
+- **Netzarim Corridor:** An east–west military road built during the war that cut northern Gaza off from the south.
+- **Fishing limits:** Oslo allowed fishing out to 20 nautical miles; in practice Israel set limits that varied between about 3 and 15 miles.
+
+**The Yellow Line and Orange Line (2025–present)**
+
+- Under the US-brokered ceasefire, based on President Trump's 20-point plan, that took effect in October 2025, Israeli forces pulled back to a demarcation called the "Yellow Line," keeping control of about 53% of Gaza. Hamas and the civilian population were left in the western part of the Strip.
+- The line was marked with yellow concrete blocks, and it has since been moved westward in many places. Netanyahu said in May 2026 that Israel controlled 60%. OCHA put the restricted area at about 65% by June 2026, and the International Crisis Group estimated 65–70% by August [@haddad2026yellowline; @tixon2026yellowline].
+- In early 2026 the military also gave aid groups maps of an "orange line," a further restricted zone of roughly 11% of Gaza where humanitarian movements must be coordinated with the army [@reuters2026orangeline].
+- Israel describes the area near the line as a dangerous operational zone and says it is needed for security until Hamas disarms. Critics, including UN agencies and Palestinian officials, say it amounts to a creeping de facto annexation that crowds about 2.1 million people into roughly a third of the Strip. Hundreds of Palestinians have been killed near the lines since the ceasefire began.
+
+### The Golan Heights (for context)
+
+- Captured from Syria in 1967. Israel applied its law there in 1981, which most countries do not recognise; the US recognised Israeli sovereignty in 2019.
+- A UN-monitored buffer zone has separated Israeli and Syrian forces since 1974. After the fall of the Assad government in December 2024, Israeli troops moved into the buffer zone and some areas beyond it.
+- About 25,000 Israeli settlers and a similar number of Druze residents live there.
+
+*Note: Area percentages and Gaza control figures are approximate and vary by source; the Gaza lines in particular have shifted repeatedly.*
+
+Sources: [@wiki2026osloareas; @anera2023areas; @caner2026e1; @npr2025e1; @joy2026e1; @haddad2026yellowline; @reuters2026orangeline; @tixon2026yellowline].
+
+### Interactive Map and Open GIS Data
+
+An interactive Leaflet map, the [Israel–Palestine Open Atlas](https://claude.ai/artifact/5Qfynby3tcFEJ7SRo169j2), shows the zones described above as switchable layers. It also includes Knesset vote shares by area from 1992 to 2021, chosen from drop-down lists for election year and party bloc. Every layer is a GeoJSON file in WGS84, so it can be loaded the same way as TIGER/Line data (`sf::st_read()` in R or `geopandas.read_file()` in Python).
+
+| Layer | Source | Notes |
+|---|---|---|
+| Country, district and governorate boundaries | geoBoundaries (William & Mary), CC BY 4.0 | Israel's 6 districts and 15 sub-districts; 16 Palestinian governorates |
+| Green Line, Old City, pre-2023 Gaza buffer zone | B'Tselem, *Conquer and Divide* map data (GitHub: btselem/map-data) |  |
+| Oslo Areas A/B/C, barrier, settlements, outposts, E1, H1/H2, firing zones, Jerusalem border | B'Tselem main map (GitHub: btselem/main-map-geojson) | Settlement population 1996–2015 from Israel's Central Bureau of Statistics |
+| Gaza refugee camps | bothness/gaza-geojson (from OCHA/HDX) |  |
+| Knesset results by polling-station hexagon | Jacob Weinbren, Israel-Data (GitHub), from Central Elections Committee results | Elections 1992–2021; 2022 not included |
+
+- **Political geography:** Israel's districts aren't political units, but voting maps show clear patterns. Tel Aviv, Haifa and the coastal suburbs lean centre-left, Jerusalem, the periphery and the settlements lean right and religious, and Arab towns vote mainly for Arab-led lists.
+- **Gaps:** Gaza's 2025 "Yellow Line" and 2026 "Orange Line" are not yet available as open data. OpenStreetMap extracts (Geofabrik's israel-and-palestine file) and OCHA's datasets on the Humanitarian Data Exchange are good further sources.
+
+## West Bank Settlements: Growth, Approval and Violence
+
+Settlements are Israeli civilian communities built in territory Israel captured in 1967. Most of the world, including the UN Security Council (Resolution 2334, 2016), the EU and the ICJ (2024 advisory opinion), considers them illegal under the Fourth Geneva Convention [@unsc2016res2334; @icj2024opinion], which bars an occupying power from moving its own civilians into occupied land. Israel disputes this, arguing that the West Bank had no recognised sovereign before 1967, that Jews have deep historic and religious ties to the land, and that residents move there voluntarily. In 2019 the first Trump administration said it no longer viewed settlements as inherently inconsistent with international law.
+
+### Population Over Time
+
+Settler numbers in the West Bank (excluding East Jerusalem), based on Israeli Central Bureau of Statistics data and settler-council estimates:
+
+| Year | Settlers | Context |
+|---|---|---|
+| 1970 | ~1,500 | Early Labor-government settlements, mostly in the Jordan Valley and Gush Etzion |
+| 1977 | ~5,000 | Likud comes to power and begins building across the central hills |
+| 1980 | ~12,400 | Rapid growth under Begin |
+| 1990 | ~76,000 | Suburban "commuter" settlements near Jerusalem and Tel Aviv |
+| 1993 | ~110,000–136,000 | Oslo Accords signed |
+| 2000 | ~200,000 | Population nearly doubles during the Oslo years |
+| 2005 | ~250,000 | Gaza settlements evacuated |
+| 2010 | ~304,000 | Large ultra-Orthodox towns drive growth |
+| 2016 | ~406,000 |  |
+| 2020 | ~463,000 |  |
+| 2023 | ~503,000 | Current government takes office (late 2022) |
+| 2026 | ~541,000 | About 5% of Israel's population |
+
+- **East Jerusalem:** A further roughly 220,000–246,000 Israelis live in East Jerusalem neighbourhoods beyond the Green Line, bringing the total to about 750,000.
+- **Growth rate:** Settler numbers roughly doubled over the past 20 years, adding 10,000–15,000 people a year. Settlements have long grown faster than Israel as a whole, partly because of high birth rates in ultra-Orthodox and religious-nationalist communities.
+- **Who settlers are:** Roughly a third are ultra-Orthodox (Haredi), concentrated in Modi'in Illit and Beitar Illit, who often move for cheaper housing rather than ideology. Others are secular suburban commuters (for example in Ma'ale Adumim and Ariel) and religious-nationalists, who make up most of the residents of small hilltop settlements deep inside the West Bank.
+- **Size of the enterprise:** About 147 official settlements and more than 200 outposts. Peace Now and Kerem Navot estimate the housing plans advanced in 2023–2025 could eventually add 160,000–200,000 more settlers.
+
+### How Settlements Are Approved
+
+Building a settlement or expanding one goes through several stages. Each stage is a chance for the government to speed things up or slow them down, which is why watchdog groups track every step.
+
+1. **Government decision:** The cabinet or security cabinet decides to establish a new settlement or formally recognise an outpost. Since 2023 these decisions have come in large batches: 9 in February 2023, 5 in June 2024, 54 in 2025 (a record) and 34 in March 2026. About half of 2025's approvals legalised outposts that already existed.
+2. **Land allocation:** Israel declares land as "state land" or assigns it to a settlement's municipal jurisdiction. In 2025 the government gave jurisdiction areas to 27 new settlements and enlarged the boundaries of 69 others.
+3. **Planning (Higher Planning Council):** Plans go to the Higher Planning Council of the Civil Administration, the Israeli military body that governs Area C. A plan is first approved for "deposit," which opens a period for public objections, and later for "validation," its final approval.
+4. **Tenders:** For government-backed projects, the Housing Ministry and Israel Land Authority issue tenders inviting contractors to bid. Some private projects skip this stage.
+5. **Building permits and construction:** Local settlement councils issue permits and construction begins, often years after planning approval.
+
+**What has changed recently**
+
+- **Civilian control:** Under the coalition agreement of late 2022, Finance Minister Bezalel Smotrich was also made a minister in the Defence Ministry, with authority over civilian affairs in the West Bank through a new Settlement Administration. Critics describe this as a shift from military to civilian rule that amounts to de facto annexation; supporters see it as normalising Israeli life there.
+- **Faster planning:** The defence minister used to allow the Higher Planning Council to meet about four times a year. Since November 2024 it has met weekly, approving hundreds of units at each session. Peace Now argues this is designed to draw less attention.
+- **Record numbers of housing units:** 12,349 units were advanced in 2023 and 9,884 in 2024. In 2025 the figure jumped to 27,941, more than double the previous record, plus 9,629 units in tenders and 35,370 more in East Jerusalem [@peacenow2026summary]. By late 2026 about 8,000 units had been advanced for the year.
+- **E1:** The long-frozen E1 plan of 3,401 homes between Jerusalem and Ma'ale Adumim received final approval in August 2025, with tenders following in December 2025.
+- **Outposts and "farms":** Outposts are built without government approval. Peace Now counted 86 new ones in 2025, including 60 small "agricultural farms" whose herds and fences can control large areas of grazing land. Many are later legalised. In 2023 the Knesset also repealed the part of the 2005 Disengagement Law that barred Israelis from four evacuated sites in the northern West Bank, opening the way to return to places like Homesh and Sa-Nur.
+- **Political outlook:** Israeli opposition leader Gadi Eisenkot, who was close to forming a new government in early December 2026, has condemned settler violence and pledged to prosecute those responsible. How a new government would handle settlement approvals is not yet clear.
+
+### Settler Violence
+
+Settler violence means attacks by Israeli civilians, usually from settlements or outposts, on Palestinians and their property. It has risen sharply since 2023 and 2026 is on track to be the worst year on record.
+
+**Scale**
+
+- OCHA, the UN's humanitarian office, recorded about six settler attacks a day causing casualties or property damage in 2026, the highest rate since it began tracking settler violence in 2006. By August the UN had counted more than 1,430 incidents affecting about 260 Palestinian communities [@toi2026unsettler].
+- The Israeli military's own figures show 867 incidents of "nationalist crime" by settlers in 2025, up from 682 in 2024.
+- OCHA counted at least 15 Palestinians killed by settlers by late July 2026, on pace to pass the previous record of 16 in 2023. Many more Palestinians are killed by Israeli forces in the West Bank, and the two can be hard to separate.
+- Human Rights Watch found that settler violence has fully or partly displaced 107 Palestinian communities, about 5,900 people, since January 2023, mainly herding and Bedouin hamlets in Area C [@hrw2026settler].
+- The conflict data group ACLED found that about half of 2026's settler attacks happened within 3 km of a newly established farming outpost, showing how outposts and violence spread together [@khdour2026acled].
+- Violence also runs the other way: OCHA recorded 17 Israelis killed in the West Bank by Palestinians between January 2025 and January 2026 [@ocha2026westbank], and Palestinian shooting and ramming attacks remain a central Israeli security concern.
+
+**Kinds of violence**
+
+- Arson of homes, cars, mosques, churches and fields.
+- Uprooting and burning olive trees, and attacks on farmers during the autumn olive harvest.
+- Physical assaults, sometimes with clubs or firearms, and in some cases killings.
+- Grazing herds on Palestinian farmland, blocking access to land and water, and stealing livestock, often to push herding communities out.
+- Night raids, threats and harassment, sometimes alongside or with the support of soldiers. After October 7, 2023, the army called up about 5,500 settler reservists into local defence battalions, which critics say blurred the line between settlers and soldiers.
+- Attacks on journalists, activists and diplomats. In October 2026, settlers attacked a group of European diplomats near Taybeh who were visiting olive harvesters.
+- **Accountability:** Arrests are uncommon and convictions rarer. Israeli leaders including Netanyahu have condemned specific attacks, while critics say the government's support for outposts and its weak enforcement encourage the violence.
+
+### Attacks on Christian Communities (December 2026)
+
+- **What happened:** Early on December 1, 2026, Israeli settlers attacked three Christian sites:
+  - **Taybeh:** Settlers set fire to the St. George Melkite Greek Catholic Church using burning tires, causing heavy damage, and sprayed graffiti including "religious war" in Hebrew. Taybeh, northeast of Ramallah, is the only fully Christian village left in the West Bank.
+  - **Aboud:** Attackers tried to burn the Latin (Roman Catholic) parish church, covered its walls with graffiti and set the priest's car on fire.
+  - **St. Chariton (Faran) Monastery:** This Orthodox monastery, founded around 330 AD in the Judean desert, was vandalised and its icons sprayed with paint.
+- **Response in Israel:** No arrests had been made as of December 1. Netanyahu condemned the attacks as shameful, the army said they damaged Israel's standing, Israel's chief rabbis called them a desecration of God's name, and the Foreign Ministry pledged about 1 million shekels (around \$300,000) to restore the Taybeh church [@yohanan2026churches]. US Ambassador Mike Huckabee called the perpetrators "Israeli terrorists" and urged prison sentences.
+- **The Pope's comments:** At his general audience on Wednesday, December 2, Pope Leo XIV condemned the attacks as "racist and anti-Christian" and called for Christians and all Palestinians to be guaranteed freedom of worship and the right to live in peace on their land [@toi2026pope; @reuters2026pope]. The language was unusually blunt for Leo, who had mostly limited himself to general appeals for peace on this conflict.
+- **Earlier incidents:** In July 2025, local church leaders accused settlers of starting a fire near Taybeh's fifth-century Church of St. George and its cemetery (an Israeli investigation later questioned parts of that account). Christian leaders in Jerusalem have also reported years of harassment, including spitting at clergy and vandalism of church property.
+- **Context:** Palestinian Christians are a small and shrinking community, numbering in the tens of thousands across the West Bank, Gaza and East Jerusalem. Church leaders say pressure from settlers, economic hardship and emigration all threaten their future in the land where Christianity began.
+
+*Note: Figures come from different monitors (Israeli government, UN, Peace Now, human rights groups) and are approximate; the parties often dispute details of specific incidents.*
+
+Sources: [@jvl2026settlements; @peacenow2026summary; @peacenow2025monitor; @eu2026settlements; @toi2026unsettler; @hrw2026settler; @khdour2026acled; @ocha2026westbank; @siddiqui2026churches; @yohanan2026churches; @toi2026pope; @reuters2026pope].
+
+## Streams Within Judaism and Their Politics
+
+Jewish identity is not one thing. It mixes religion, peoplehood and nationality, and Jews disagree sharply about how much each should count. Those disagreements shape Israeli politics and views on a Palestinian state.
+
+### An Old Argument: Maccabees and Hellenists
+
+- **The history (c. 167–160 BC):** Under the Seleucid Greek empire, some Jews (the Hellenists) adopted Greek names, education and customs, and some priestly elites loosened observance. When King Antiochus IV banned core Jewish practices and desecrated the Temple, the priest Mattathias and his sons, led by Judah Maccabee, revolted. They rededicated the Temple (the origin of Hanukkah) and founded the Hasmonean dynasty.
+- **More than a revolt:** It was partly a war against a foreign empire and partly a Jewish civil war over identity. Historians note the Hasmoneans themselves later adopted many Greek ways.
+- **A lasting political symbol:** "Maccabees versus Hellenists" is still used to cast one side as loyal guardians of identity and the other as assimilators. Netanyahu and others have used it against opponents; critics say this brands fellow Jews as traitors, while supporters see it as defending national identity.
+
+### Religious Streams in Israel
+
+Almost all Israeli Jews place themselves in one of four groups. Among Jewish adults aged 20+, as of Rosh Hashanah 2026 (Central Bureau of Statistics) [@druckman2026population]:
+
+| Group | Share | In brief |
+|---|---|---|
+| Hiloni (secular) | 39.6% | Largest group; mostly sees Jewishness as nationality and culture; favours separating religion and state |
+| Masorti (traditional) | 35.8% (21.8% "not very religious", 14.0% "traditional-religious") | Keeps customs such as Shabbat dinner and holidays without strict observance; disproportionately Mizrahi; often pluralistic |
+| Dati (religious / Modern Orthodox, incl. Religious Zionists) | 12.4% | Observant and engaged with modern society; serves in the army; the base of the settler movement |
+| Haredi (ultra-Orthodox) | 11.5% | Strictly observant, largely separate communities centred on Torah study; fastest-growing group |
+
+- **Religion and state:** Haredi and Dati Jews mostly want the state to promote religious values, while secular Jews strongly favour separation. This drives fights over marriage law, Shabbat, conversion and the Haredi draft exemption.
+- **Identity first:** Most secular Jews see themselves as Israeli first and Jewish second; most Orthodox Jews say the reverse.
+- **Movement between groups:** About one in five Israeli Jews (22%) has moved from one group to another since childhood, more often toward less observance; Haredim keep the most members [@lesage2025switching].
+
+### Denominations, Mostly in the Diaspora
+
+- **Orthodox:** Accepts Jewish law (halakha) as binding. Includes Modern Orthodox and the Haredi world, itself split into Hasidic courts (such as Chabad, Satmar and Ger), Lithuanian-style "Litvish" yeshiva communities, and Sephardi Haredim (represented in Israel by Shas).
+- **Conservative (called Masorti abroad):** Treats Jewish law as binding but able to evolve.
+- **Reform:** The largest stream among American Jews; sees tradition as a guide rather than binding law; egalitarian.
+- **Reconstructionist and Humanistic:** Smaller movements that treat Judaism mainly as an evolving civilisation or culture.
+- **In Israel:** The Orthodox Chief Rabbinate controls marriage, divorce and conversion, so Reform and Conservative rabbis have limited official standing there. Recognition of these movements, including prayer at the Western Wall, is a recurring strain between Israel and much of American Jewry.
+- **US Jews (Pew, 2020, approximate):** roughly 37% Reform, 17% Conservative, 9% Orthodox and about a third with no denomination [@pew2021jewishamericans].
+
+### Ethnic Communities
+
+- **Ashkenazim:** From Central and Eastern Europe; dominated Israel's founding Labour elite.
+- **Sephardim and Mizrahim:** From Spain's diaspora and from the Middle East and North Africa. Many arrived in the 1950s and felt marginalised by the Ashkenazi establishment, which helped Likud win power in 1977.
+- **Others:** Ethiopian Jews (Beta Israel) and about a million immigrants from the former Soviet Union, who are largely secular.
+
+### Strands of Zionism and Non-Zionism
+
+- **Political and Labour Zionism:** Theodor Herzl's movement was largely secular, treating Jews as a nation needing a state. Labour Zionists added socialism: kibbutzim, the Histadrut labour federation, and David Ben-Gurion's governments, which led Israel for its first 29 years.
+- **Revisionist Zionism:** Ze'ev Jabotinsky's nationalist, free-market and security-focused stream; the ancestor of Likud.
+- **Religious Zionism:** Sees the state and the land as part of a divine redemption. After 1967, Rabbi Zvi Yehuda Kook's followers made settling the West Bank a religious mission (Gush Emunim). Today's Religious Zionism party is its most hardline political voice.
+- **Haredi non-Zionism:** Mainstream Haredi parties (Shas, United Torah Judaism) work within the state for religious funding and autonomy, and are often less driven by "Greater Israel" ideology, though their voters have moved right.
+- **Haredi anti-Zionism:** Groups such as Satmar Hasidim and the small Neturei Karta reject a Jewish state before the Messiah on theological grounds.
+- **Liberal and post-Zionist voices:** Some on the Israeli and diaspora left argue for a state that is less defined by Jewish identity, or for one state with equal rights.
+
+### How This Maps onto Politics and the Two-State Question
+
+- **Voting:** In Israel Democracy Institute data from 2022–23, about 97% of Haredi voters, 80% of national-religious voters and two-thirds of traditional voters backed parties in Netanyahu's coalition. Secular voters lean toward centrist and centre-left parties [@feierberg2026idi].
+- **Two states:** Support tends to fall as religiosity rises. It is highest among secular and left-leaning Jews and lowest among Religious Zionists and settlers (see the polling sections above, where only about 8% of settlers back two states).
+- **Diaspora:** Liberal-stream American Jews are on average more supportive of a two-state outcome and more critical of settlements than Israeli Jews, while Orthodox Americans lean closer to the Israeli right.
+- **The modernisers-versus-traditionalists debate is internal:** Critics argue some religious-nationalist strands put land and group identity above pluralism and equal rights for non-Jews. Others point out that Jewish life has repeatedly modernised, through Reform, secular Zionism and today's large secular majority. It also matters to keep criticism of particular movements or policies separate from claims about Jews as a whole, since "Jews won't adapt or belong" has a long history as an antisemitic trope.
+
+*Note: Percentages are approximate and depend on how surveys define each group.*
+
+Sources: [@druckman2026population; @pew2016israel; @lesage2025switching; @feierberg2026idi; @eichner2023traditional].
+
+## Sunni and Shia Islam
+
+Almost all Muslims in Israel and the Palestinian territories are Sunni. The Sunni–Shia divide still matters for the conflict, because it shapes regional alliances: Iran, the leading Shia power, backs Hezbollah and the Houthis (Shia) as well as Hamas (Sunni), while Sunni-led Saudi Arabia, the UAE and Egypt are its main rivals.
+
+### Origins of the Split
+
+- **632 AD – Succession:** When the Prophet Muhammad died, his followers disagreed over who should lead. Most backed his companion and father-in-law **Abu Bakr**, chosen by community leaders; they became the **Sunnis** (from *ahl al-sunna*, "people of the Prophet's tradition"). A minority held that leadership belonged to Muhammad's family, through his cousin and son-in-law **Ali**; they became the **Shia** (from *Shi'at Ali*, "the party of Ali").
+- **656–661 – Ali's caliphate:** Ali became the fourth caliph, but civil war followed and he was assassinated. Power passed to the Umayyad dynasty under **Muawiya**.
+- **680 – Karbala:** Ali's son **Hussein** and a small band were killed at Karbala, in today's Iraq, by forces of Muawiya's son **Yazid**. Hussein's martyrdom became the defining story of Shia identity, mourned every year on **Ashura**.
+- **Later development:** Most Shia ("Twelvers") follow a line of 12 Imams descended from Ali, the last of whom, the Mahdi, they believe is hidden and will return. Shia Islam developed a clerical hierarchy, with ayatollahs as guides for believers. Sunni Islam has no comparable central clergy and draws authority from scholars and four schools of law. Smaller branches include the Zaydis (Yemen) and Ismailis; the Druze and Alawites grew out of Shia Islam but are usually treated as distinct.
+- **Shared core:** Both accept the Quran, the Prophet, the five daily prayers, Ramadan fasting and the Hajj pilgrimage. Sunnis are about 85–90% of the world's Muslims.
+
+### Where Arab States Fall
+
+| Country | Majority | Notes |
+|---|---|---|
+| Saudi Arabia | Sunni | Shia minority of roughly 10–15%, mainly in the oil-rich Eastern Province |
+| Egypt, Jordan, Palestinians, North Africa | Sunni | Nearly all Sunni |
+| Syria | Sunni (about 70%) | The Assad family, who ruled until December 2024, came from the Alawite minority |
+| UAE, Qatar | Sunni | Small Shia minorities |
+| Kuwait | Sunni | Shia about a quarter to a third of citizens |
+| Oman | Ibadi | A third branch, distinct from both Sunni and Shia |
+| Iraq | Shia (about 60–65%) | Sunni-led under Saddam Hussein; Shia-led governments since 2003 |
+| Bahrain | Shia (majority) | Ruled by a Sunni royal family |
+| Lebanon | Mixed | Roughly a third each Sunni, Shia and Christian; no census since 1932; Hezbollah is Shia |
+| Yemen | Sunni (narrow) | Large Zaydi Shia minority, which includes the Houthis |
+
+Iran (about 90% Shia) is Persian, not Arab. Turkey is mainly Sunni; Azerbaijan is mainly Shia.
+
+### Naming Conventions
+
+**Traditional Arabic name parts**
+
+- **Ism:** the given name, such as Muhammad or Fatima.
+- **Nasab:** lineage, using *ibn* or *bin* ("son of") or *bint* ("daughter of"). Today many people simply list their father's and grandfather's names after their own.
+- **Kunya:** an honorific naming one's eldest child, such as *Abu Ahmad* ("father of Ahmad") or *Umm Ahmad* ("mother of Ahmad"). Many Palestinian leaders were known this way, such as Yasser Arafat (Abu Ammar) and Mahmoud Abbas (Abu Mazen).
+- **Nisba:** a surname from a place, tribe or trade, such as *al-Masri* ("the Egyptian") or *al-Khalili* ("from Hebron").
+- **Abd al- names:** "servant of" plus one of God's names, such as Abdullah or Abd al-Rahman.
+
+**Names shared by Sunnis and Shia**
+
+- **Muhammad** (and Ahmad, Mahmoud, Mustafa) is the most common name across the Muslim world.
+- **Ali, Hassan, Hussein and Fatima** are especially beloved by Shia because they are the Prophet's family, but they are also common among Sunnis. Jordan's late King Hussein and Saddam Hussein were both Sunni.
+
+**Names more associated with Shia**
+
+- "Servant of" names using a figure from the Prophet's family rather than God, such as *Abd al-Hussein*, *Abd al-Zahra* or *Abd al-Amir*. Many Sunnis reject these on religious grounds, so they are strong Shia markers.
+- Names and titles of later Imams, such as *Kadhim*, *Ridha/Reza*, *Baqir*, *Sadiq*, *Taqi* and *Mahdi*, and *Zahra*, a title of Fatima. Some, like Jafar and Abbas, are also used by Sunnis.
+
+**Names more associated with Sunnis**
+
+- Names of the first caliphs and companions whom Shia regard as having passed over Ali: *Abu Bakr*, *Umar (Omar)* and *Uthman (Osman)*, along with *Aisha*, the Prophet's wife who fought against Ali.
+- *Muawiya* and *Yazid*, which most Shia avoid entirely because of Karbala.
+- During Iraq's sectarian violence in 2006–07, some men named Umar were killed for their name, and others changed names or carried false IDs.
+
+**Other communities**
+
+- Arab Christians often use names such as *George*, *Elias*, *Hanna* (John), *Boulos* (Paul), *Mariam* or *Nicola*, alongside neutral Arabic names.
+- Druze names are often neutral Arabic names, such as *Salman*, *Kamal* or *Akram*.
+- Many popular names, such as Rami, Samir, Karim, Layla or Nadia, are shared across faiths, so a name alone is not a reliable guide to someone's religion or sect.
+
+*Note: Population shares are approximate; several countries have no recent census by sect.*
+
+## References {.unnumbered}
+
+::: {#refs}
+:::
